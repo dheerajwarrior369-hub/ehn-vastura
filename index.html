@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vastura by EHN · Saaf bhi. Shuddh bhi.</title>
+<meta name="description" content="EHN Vastura Vastu Dosh Nashak Cleaner. Kala namak aur fitkari ka mishran, Sandal Fresh aur Camphor Fresh mein. 1 litre aur 5 litre.">
+<meta property="og:title" content="Vastura by EHN · Saaf bhi. Shuddh bhi.">
+<meta property="og:description" content="Vastu Dosh Nashak Cleaner. Kala namak aur fitkari ka mishran.">
+<meta property="og:image" content="https://dheerajwarrior369-hub.github.io/ehn-vastura/assets/og.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dheerajwarrior369-hub.github.io/ehn-vastura/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dheerajwarrior369-hub.github.io/ehn-vastura/">
+<meta name="theme-color" content="#F4EBDD">
+<link rel="icon" href="assets/ehn-logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Mukta:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero-bg.webp">
+<link rel="preload" as="image" href="assets/sandal-1l.webp">
+<link rel="stylesheet" href="scrollcraft.css">
+<style>
+  :root {
+    --sc-canvas:     #F4EBDD;
+    --sc-surface:    #EADBC6;
+    --sc-ink:        #2B1709;
+    --sc-ink-soft:   #6B4E3B;
+    --sc-accent:     #B5521B;
+    --sc-accent-ink: #FFF7EC;
+    --sc-font-display: "Fraunces", Georgia, serif;
+    --sc-font-text:    "Mukta", system-ui, sans-serif;
+    --sc-shadow-color: 25 45% 22%;
+    --dev: "Tiro Devanagari Hindi", "Mukta", serif;
+    --chandan: #F2C6A2;
+    --kapur:   #D5EBC8;
+    --kapur-ink: #2F5A1E;
+  }
+  html { background: var(--sc-canvas); }
+  body { color: var(--sc-ink); font-family: var(--sc-font-text); }
+  .dev { font-family: var(--dev); font-weight: 400; letter-spacing: 0; }
+  .sc-display { font-variation-settings: "opsz" 120; font-weight: 420; }
+  .sc-display em { font-style: italic; font-weight: 360; color: var(--sc-accent); }
+  .sc-grain { opacity: .035; }
+  img { max-width: 100%; height: auto; }
+
+  /* ---------- the bar ---------- */
+  .bar {
+    position: fixed; inset: 0 0 auto 0; z-index: 60;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: clamp(.7rem, 1.6vw, 1.1rem) var(--sc-gutter);
+    pointer-events: none;
+  }
+  .bar > * { pointer-events: auto; }
+  .mark { display: flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--sc-ink); }
+  .mark img { width: 44px; height: 44px; border-radius: 50%; box-shadow: var(--sc-e1); }
+  .mark span { font-family: var(--sc-font-display); font-style: italic; font-size: 1.35rem; font-weight: 500; letter-spacing: -.01em; }
+  .bar__cta {
+    font: 600 var(--sc-t-sm)/1 var(--sc-font-text); letter-spacing: .02em;
+    color: var(--sc-accent-ink); background: var(--sc-accent);
+    padding: .8rem 1.15rem .72rem; border-radius: var(--sc-r-pill); text-decoration: none;
+    box-shadow: var(--sc-e2);
+  }
+  .bar__cta:hover { background: #9C4414; }
+
+  /* ---------- 1 · hero: layered, pinned, camera leans in ---------- */
+  .hero { --q: var(--sc-p, 0); background: #EFE4D3; }
+  .hero__bg {
+    position: absolute; inset: -4% 0 0 0; width: 100%; height: 104%;
+    object-fit: cover; object-position: 50% 60%; max-width: none;
+    transform: translate3d(0, calc(var(--q) * -3%), 0) scale(calc(1.02 + var(--q) * .07));
+    transform-origin: 56% 70%;
+  }
+  .hero__ghost {
+    position: absolute; z-index: 1; left: 39%; top: 18%;
+    font-family: var(--dev); font-size: clamp(9rem, 24vw, 26rem); line-height: 1;
+    color: rgb(120 70 36 / .085); white-space: nowrap; pointer-events: none;
+    transform: translate3d(0, calc(var(--q) * -9vh), 0);
+  }
+  .hero__product {
+    position: absolute; z-index: 2; left: 47%; bottom: 13vh; height: 58vh; width: auto;
+    transform: translate3d(0, calc(var(--q) * -4vh), 0) scale(calc(1 + var(--q) * .12));
+    transform-origin: 50% 100%;
+  }
+  .hero__product img { height: 100%; width: auto; max-width: none; display: block; position: relative; z-index: 1; }
+  .hero__product::after {
+    content: ""; position: absolute; left: -18%; right: -18%; bottom: -2.2vh; height: 5vh;
+    background: radial-gradient(50% 50% at 50% 50%, rgb(70 38 14 / .38), transparent 70%);
+    z-index: 0;
+  }
+  .hero__fg {
+    position: absolute; z-index: 4; left: -2vw; bottom: -9vh; height: 40vh; width: auto;
+    max-width: none; filter: drop-shadow(0 18px 22px rgb(60 30 10 / .28));
+    transform: translate3d(calc(var(--q) * -6vw), calc(var(--q) * 26vh), 0) scale(calc(1 + var(--q) * .18));
+  }
+  .hero__floor { position: absolute; inset: auto 0 0 0; height: 22vh; z-index: 3;
+    background: linear-gradient(to top, rgb(239 228 211 / .9), transparent); pointer-events: none; }
+  .hero__copy { left: var(--sc-gutter); top: clamp(6.5rem, 17vh, 11rem); bottom: auto; max-width: min(36rem, 40vw); z-index: 5; }
+  .hero__copy .kicker { font: 600 var(--sc-t-xs)/1.3 var(--sc-font-text); letter-spacing: var(--sc-track-wide); text-transform: uppercase; color: var(--sc-ink-soft); margin: 0 0 1.1rem; }
+  .hero__copy h1 { font-size: clamp(3.4rem, 1.4rem + 6vw, 7.8rem); }
+  .hero__copy .lede { margin: 1.4rem 0 0; font-size: var(--sc-t-lg); line-height: 1.45; color: var(--sc-ink-soft); max-width: 30ch; }
+  .hero__copy .lede .dev { color: var(--sc-ink); }
+  .hero__note {
+    position: absolute; z-index: 5; left: calc(47% + 25vh); bottom: 22vh; width: 15rem;
+    border-top: 1px solid var(--sc-hairline-strong); padding-top: .8rem;
+    font-size: var(--sc-t-sm); line-height: 1.45; color: var(--sc-ink-soft);
+  }
+  .hero__note b { display: block; font: 500 var(--sc-t-lg)/1.15 var(--sc-font-display); color: var(--sc-ink); margin-bottom: .2rem; }
+
+  /* ---------- 2 · hook: type assembles on a held ground ---------- */
+  .hook { background: #E9D4BA; }
+  .hook__a, .hook__b { position: absolute; z-index: 2; }
+  .hook__a { left: var(--sc-gutter); top: 50%; translate: 0 -50%; max-width: min(56rem, 80vw); }
+  .hook__b { right: var(--sc-gutter); top: 50%; translate: 0 -50%; max-width: min(50rem, 82vw); text-align: right; }
+  .hook small { display: block; font: 500 var(--sc-t-lg)/1.3 var(--sc-font-text); color: var(--sc-ink-soft); margin-bottom: 1rem; }
+  .hook__q { display: block; font-family: var(--dev); font-size: clamp(3rem, 1rem + 6.4vw, 7.6rem); line-height: 1.12; color: var(--sc-accent); margin: .6rem 0 .4rem; }
+  .hook__qlat { font: italic 400 var(--sc-t-lg)/1.2 var(--sc-font-display); color: var(--sc-ink-soft); }
+  .hook__sprig { position: absolute; z-index: 1; width: clamp(12rem, 20vw, 22rem); max-width: none; opacity: .95;
+    right: 5vw; bottom: 4vh; rotate: 12deg; --sw: clamp(0, calc((var(--sc-p, 0) - .3) / .2), 1);
+    transform: translate3d(calc(var(--sw) * -68vw), calc(var(--sc-p, 0) * -4vh), 0) rotate(calc(var(--sw) * -24deg)); filter: drop-shadow(0 16px 20px rgb(60 30 10 / .2)); }
+
+  /* ---------- 3 · inside: reading section + wipes ---------- */
+  .inside { padding-block: clamp(3rem, 7vw, 7rem) var(--sc-section); }
+  .inside__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 5vw, 6rem); align-items: center; }
+  .inside .sc-label { font: 600 var(--sc-t-xs)/1.3 var(--sc-font-text); letter-spacing: var(--sc-track-wide); text-transform: uppercase; color: var(--sc-accent); }
+  .inside h2 { font-size: var(--sc-t-3xl); margin-top: 1rem; }
+  .inside p { font-size: var(--sc-t-base); line-height: var(--sc-leading-body); color: var(--sc-ink-soft); max-width: 44ch; }
+  .inside blockquote { margin: 2.2rem 0 0; padding-left: 1.1rem; border-left: 2px solid var(--sc-accent); font: italic 400 var(--sc-t-lg)/1.35 var(--sc-font-display); color: var(--sc-ink); }
+  .inside blockquote cite { display: block; margin-top: .4rem; font: 500 var(--sc-t-xs)/1.3 var(--sc-font-text); font-style: normal; letter-spacing: .06em; text-transform: uppercase; color: var(--sc-ink-soft); }
+  .duo { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(.8rem, 1.6vw, 1.4rem); }
+  .duo figure { margin: 0; }
+  .duo figure:nth-child(2) { margin-top: clamp(3rem, 8vw, 8rem); }
+  .tile { position: relative; aspect-ratio: 4 / 5; border-radius: var(--sc-r-lg); overflow: hidden; display: grid; place-items: center; box-shadow: var(--sc-e2); }
+  .tile--namak { background: radial-gradient(120% 90% at 30% 20%, #F3E2CF, #D9B9A0); }
+  .tile--fitkari { background: radial-gradient(120% 90% at 70% 20%, #F4F1EB, #CFC9C0); }
+  .tile img { width: 92%; filter: drop-shadow(0 22px 22px rgb(50 25 10 / .28)); }
+  .duo figcaption { margin-top: .9rem; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font: 500 var(--sc-t-lg)/1.2 var(--sc-font-display); }
+  .duo figcaption .dev { font-size: var(--sc-t-lg); color: var(--sc-ink-soft); }
+
+  /* ---------- 4 · pour: the one scrub ---------- */
+  .pour .sc-stage__poster, .pour video { object-position: 42% 50%; }
+  .pour .sc-copy--trail { max-width: min(30rem, 36vw); bottom: auto; top: 50%; translate: 0 -50%; }
+  .pour h2 { font-size: var(--sc-t-3xl); }
+  .pour p { margin: 1.2rem 0 0 auto; font-size: var(--sc-t-lg); line-height: 1.45; color: var(--sc-ink-soft); max-width: 26ch; }
+  .pour .sc-scrim--trail { --sc-scrim-a: 86%; }
+
+  /* ---------- 5 · mandala: the peak, the signature ---------- */
+  .mandala { --m: var(--sc-p, 0); background: #EFEBE5; }
+  .mandala__floor { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; max-width: none;
+    transform: scale(calc(1.12 - var(--m) * .1)); }
+  .mandala__wash { position: absolute; inset: 0; background: radial-gradient(70% 60% at 64% 52%, transparent 30%, rgb(239 235 229 / .55)); }
+  .board {
+    --s: min(78vh, 46vw);
+    position: absolute; z-index: 2; width: var(--s); height: var(--s);
+    left: 64%; top: 52%; translate: -50% -50%;
+    --d1: clamp(0, calc((var(--m) - .03) / .2), 1);
+    --d2: clamp(0, calc((var(--m) - .18) / .16), 1);
+    --land: clamp(0, calc((var(--m) - .7) / .13), 1);
+    rotate: calc((1 - var(--d1)) * -6deg);
+  }
+  .board svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .board .ln { fill: none; stroke: #5E3826; stroke-width: 3.2; stroke-linecap: round; stroke-dasharray: 1; }
+  .board .ln--o { stroke-dashoffset: calc(1 - var(--d1)); }
+  .board .ln--i { stroke-dashoffset: calc(1 - var(--d2)); stroke-width: 2.2; stroke: #7A4A33; }
+  .board .ln--g { stroke: rgb(255 214 150 / .9); stroke-width: 9; stroke-dashoffset: calc(1 - var(--d1)); filter: blur(5px); }
+  .cells { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, 1fr); }
+  .cell {
+    --on: clamp(0, calc((var(--m) - var(--t)) / .045), 1);
+    position: relative; display: grid; place-content: center; text-align: center; gap: .15rem;
+    opacity: var(--on);
+    background: radial-gradient(60% 60% at 50% 50%, rgb(255 220 160 / calc(var(--on) * .55)), transparent 72%);
+  }
+  .cell .dev { font-size: clamp(1.1rem, .7rem + 1.3vw, 2rem); line-height: 1.1; color: #4A2A18; transform: translateY(calc((1 - var(--on)) * 10px)); }
+  .cell small { font: 600 clamp(.62rem, .5rem + .3vw, .78rem)/1.2 var(--sc-font-text); letter-spacing: .14em; text-transform: uppercase; color: #7A5A45; }
+  .cell--c { --on: var(--land); }
+  .cell--c .dev, .cell--c small { position: relative; z-index: 2; translate: 0 calc(var(--s) * .13); }
+  .lander {
+    position: absolute; z-index: 3; left: 50%; top: 50%; height: calc(var(--s) * .44); width: auto; max-width: none;
+    translate: -50% -58%;
+    opacity: clamp(0, calc(var(--land) * 3), 1);
+    transform: translate3d(0, calc((1 - var(--land)) * -46vh), 0) scale(calc(1.7 - var(--land) * .7)) rotate(calc(-38deg + var(--land) * 18deg));
+    filter: drop-shadow(calc(var(--land) * 18px) calc(var(--land) * 22px) calc(8px + var(--land) * 10px) rgb(50 25 10 / calc(.15 + var(--land) * .25)));
+  }
+  .ring { position: absolute; z-index: 1; left: 50%; top: 50%; width: calc(var(--s) * .3); aspect-ratio: 1; translate: -50% -50%;
+    border-radius: 50%; border: 2px solid rgb(181 82 27 / .55); opacity: calc(var(--land) * (1 - clamp(0, calc((var(--m) - .86) / .1), 1)));
+    scale: calc(.6 + var(--land) * 1.1); }
+  .mandala__copy { position: absolute; z-index: 4; left: var(--sc-gutter); top: 50%; translate: 0 -50%; width: min(30rem, 34vw); }
+  .mandala__copy > div { position: absolute; left: 0; top: 50%; translate: 0 -50%; width: 100%; }
+  .mandala__copy h2 { font-size: var(--sc-t-2xl); }
+  .mandala__copy p { margin: 1rem 0 0; font-size: var(--sc-t-base); line-height: var(--sc-leading-body); color: var(--sc-ink-soft); }
+  .mandala__copy .dev { color: var(--sc-accent); }
+
+  /* ---------- 6 · range: lateral rail ---------- */
+  .range { background: var(--sc-canvas); }
+  .rail { display: flex; gap: clamp(1rem, 2vw, 1.8rem); align-items: center; height: 100%; padding-inline: var(--sc-gutter); width: max-content; }
+  .rail__lead { width: min(26rem, 80vw); flex: none; }
+  .rail__lead h2 { font-size: var(--sc-t-3xl); }
+  .rail__lead p { margin-top: 1.2rem; color: var(--sc-ink-soft); font-size: var(--sc-t-lg); line-height: 1.45; }
+  .sku { flex: none; width: clamp(17rem, 24vw, 24rem); height: min(74vh, 44rem); border-radius: var(--sc-r-lg); position: relative; overflow: hidden;
+    display: flex; flex-direction: column; justify-content: flex-end; padding: 1.4rem; box-shadow: var(--sc-e2); }
+  .sku--chandan { background: linear-gradient(170deg, #F7DAC1, var(--chandan) 60%, #E5A97E); }
+  .sku--kapur { background: linear-gradient(170deg, #EAF5E2, var(--kapur) 60%, #A9D58F); }
+  .sku__ing { position: absolute; width: 78%; left: 50%; bottom: 25%; translate: -50% 0; max-width: none; filter: drop-shadow(0 14px 16px rgb(40 20 5 / .22)); z-index: 1; }
+  .sku__pack { position: absolute; left: 50%; top: 6%; height: 66%; width: auto; max-width: none; translate: -50% 0; z-index: 2; filter: drop-shadow(0 26px 24px rgb(40 20 5 / .3)); }
+  .sku--can .sku__pack { height: 62%; top: 9%; }
+  .sku__meta { position: relative; z-index: 3; display: flex; justify-content: space-between; align-items: end; gap: 1rem;
+    background: rgb(255 250 243 / .82); backdrop-filter: blur(8px); border-radius: var(--sc-r-md); padding: .9rem 1rem; }
+  .sku h3 { margin: 0; font: 500 var(--sc-t-xl)/1 var(--sc-font-display); letter-spacing: -.01em; }
+  .sku h3 + span { display: block; margin-top: .35rem; font-size: var(--sc-t-sm); color: var(--sc-ink-soft); }
+  .sku .size { font: 600 var(--sc-t-lg)/1 var(--sc-font-text); white-space: nowrap; }
+  .sku--kapur .size { color: var(--kapur-ink); }
+  .sku--chandan .size { color: var(--sc-accent); }
+  .rail__note { flex: none; width: min(22rem, 78vw); padding-right: 4vw; }
+  .rail__note p { font: italic 400 var(--sc-t-xl)/1.25 var(--sc-font-display); margin: 0 0 1.4rem; }
+  .rail__note a { color: var(--sc-accent); font-weight: 600; text-underline-offset: 4px; }
+
+  /* ---------- 7 · close: the toran, the call ---------- */
+  .close { background: linear-gradient(180deg, #F2E3CD, #EBD5B8); }
+  .close__stage { display: grid; place-items: center; }
+  .close__toran { position: absolute; z-index: 1; top: 0; left: 50%; translate: -50% -42%; width: 104vw; max-width: none; pointer-events: none;
+    filter: drop-shadow(0 18px 18px rgb(70 30 5 / .22)); }
+  .close__inner { position: relative; z-index: 2; text-align: center; max-width: 56rem; padding: max(25vw, 15vh) var(--sc-gutter) 9vh; }
+  .close h2 { font-size: var(--sc-t-3xl); }
+  .close .quote { margin: 1.4rem auto 2.2rem; color: var(--sc-ink-soft); font-size: var(--sc-t-lg); }
+  .cta { display: inline-flex; align-items: center; gap: .8rem; font: 600 var(--sc-t-lg)/1 var(--sc-font-text); color: var(--sc-accent-ink); background: var(--sc-accent);
+    padding: 1.15rem 1.8rem 1.05rem; border-radius: var(--sc-r-pill); text-decoration: none; box-shadow: var(--sc-e3); }
+  .cta:hover { background: #9C4414; }
+  .close__contact { margin-top: 1.4rem; display: flex; gap: 1.4rem; justify-content: center; flex-wrap: wrap; font-size: var(--sc-t-base); }
+  .close__contact a { color: var(--sc-ink); text-underline-offset: 4px; }
+  .foot { position: absolute; z-index: 2; inset: auto 0 0 0; display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    padding: 1rem var(--sc-gutter) 1.2rem; border-top: 1px solid var(--sc-hairline); font-size: var(--sc-t-xs); color: var(--sc-ink-soft); }
+  .foot img { width: 34px; height: 34px; border-radius: 50%; vertical-align: middle; margin-right: .6rem; }
+
+  /* ---------- phones: their own composition ---------- */
+  @media (max-width: 860px) {
+    .mark span { font-size: 1.15rem; }
+    .mark img { width: 38px; height: 38px; }
+    .bar__cta { padding: .7rem .95rem .62rem; }
+    .hero__bg { object-position: 64% 60%; }
+    .hero__ghost { left: 50%; top: 40%; translate: -50% 0; font-size: 44vw; }
+    .hero__product { left: 50%; bottom: 9vh; height: 44vh; translate: -50% 0; }
+    .hero__fg { height: 24vh; left: -10vw; bottom: -6vh; }
+    .hero__copy { top: 6.4rem; max-width: none; right: var(--sc-gutter); }
+    .hero__copy h1 { font-size: clamp(2.9rem, 13vw, 4.2rem); }
+    .hero__copy .lede { font-size: 1.05rem; margin-top: .9rem; }
+    .hero__note { display: none; }
+    .hook__a, .hook__b { max-width: none; right: var(--sc-gutter); left: var(--sc-gutter); }
+    .hook__a .sc-display { font-size: clamp(2.4rem, 10.5vw, 3.6rem); }
+    .hook__sprig { width: 40vw; right: 4vw; bottom: 4vh; opacity: .95; }
+    .hook__q { font-size: clamp(2.6rem, 12vw, 4rem); }
+    .inside__grid { grid-template-columns: 1fr; }
+    .pour .sc-stage__poster, .pour video { object-position: 34% 50%; }
+    .pour .sc-copy--trail { top: auto; bottom: 7vh; translate: none; max-width: none; left: var(--sc-gutter); text-align: left; }
+    .pour p { margin-left: 0; }
+    .pour .sc-scrim--trail { --sc-scrim-angle: 0deg; }
+    .board { --s: min(86vw, 52vh); left: 50%; top: 63%; }
+    .mandala__copy { left: var(--sc-gutter); right: var(--sc-gutter); width: auto; top: 6rem; translate: none; height: 14rem; }
+    .mandala__copy > div { top: 0; translate: none; }
+    .mandala__copy h2 { font-size: clamp(1.9rem, 8vw, 2.5rem); }
+    .mandala__copy p { font-size: 1rem; margin-top: .6rem; }
+    .mandala__wash { background: linear-gradient(180deg, rgb(239 235 229 / .92) 0 34%, transparent 50%); }
+    .sku { width: 76vw; height: min(66vh, 34rem); }
+    .close__toran { width: 190vw; translate: -50% -40%; }
+    .close__inner { padding-top: 58vw; padding-bottom: 14vh; }
+    .close h2 { font-size: clamp(2.2rem, 9.5vw, 3rem); }
+    .foot { flex-direction: column; text-align: center; gap: .3rem; }
+  }
+
+  /* ---------- motion off: every bespoke state lands at its end ---------- */
+  @media (prefers-reduced-motion: reduce) {
+    .hero, .mandala { --q: 0; --m: 1; }
+    .board { --d1: 1; --d2: 1; --land: 1; rotate: none; }
+    .cell { --on: 1; }
+    .ring { display: none; }
+    .lander { transform: rotate(-20deg); }
+    .hook__sprig { transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<span data-sc-progress></span>
+<div class="sc-grain" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="mark" href="#top" aria-label="EHN Vastura, top of page">
+    <img src="assets/ehn-logo.webp" width="44" height="44" alt="EHN, Everyday Hygienic Need">
+    <span>Vastura</span>
+  </a>
+  <a class="bar__cta" href="#order">Order karein</a>
+</header>
+
+<main id="top">
+
+  <!-- 1 · RECOGNITION: a sunlit puja corner, the bottle standing in the light. Layered planes. -->
+  <section class="hero" data-sc-act="pin" data-sc-span="2.3" data-sc-drift="#F3E9DA">
+    <div data-sc-stage>
+      <img class="hero__bg" src="assets/hero-bg.webp" width="2400" height="1350" alt="Subah ki dhoop mein safed marble ka farsh aur puja ka kona" fetchpriority="high">
+      <div class="hero__ghost dev" aria-hidden="true">शुद्ध</div>
+      <div class="hero__product">
+        <img src="assets/sandal-1l.webp" width="488" height="1500" alt="EHN Vastura Vastu Dosh Nashak Cleaner, Sandal Fresh 1 litre bottle">
+      </div>
+      <div class="hero__floor" aria-hidden="true"></div>
+      <img class="hero__fg" src="assets/diya.webp" width="1100" height="598" alt="" aria-hidden="true">
+
+      <div class="sc-copy hero__copy" data-sc-cue="0 0.62 0">
+        <p class="kicker">EHN Vastura · Vastu Dosh Nashak Cleaner</p>
+        <h1 class="sc-display" data-sc-kinetic="lines">Saaf bhi. <em>Shuddh</em> bhi.</h1>
+        <p class="lede">Kala namak aur fitkari wala floor cleaner. <span class="dev">साफ़ भी, शुद्ध भी।</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · TENSION / WIT: the question, then the neighbour's line -->
+  <section class="hook" data-sc-act="pin" data-sc-span="2.6" data-sc-drift="#E9D4BA">
+    <div data-sc-stage>
+      <img class="hook__sprig" src="assets/sandal.webp" width="1000" height="558" alt="" aria-hidden="true">
+      <div class="hook__a" data-sc-cue="0 0.46 0 0.12">
+        <small>Kabhi socha tha,</small>
+        <p class="sc-display sc-display--lg" data-sc-kinetic="lines">vastu ka itna bada upay ek bottle mein mil jaayega?</p>
+      </div>
+      <div class="hook__b" data-sc-cue="0.48 1 0.14 0.1">
+        <small>Isse pochha lagaiye, phir padosi poochne aa jaate hain:</small>
+        <span class="hook__q" lang="hi">पूजा करवाई है क्या?</span>
+        <span class="hook__qlat">“Pooja karwayi hai kya?”</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · SUBSTANCE: what's inside. A reading section with two wipes. -->
+  <section class="sc-section inside" data-sc-act="flow" data-sc-drift="#F5ECDF">
+    <div class="sc-wrap inside__grid">
+      <div class="sc-stack" data-sc-in data-sc-stagger="70">
+        <p class="sc-label">Andar kya hai</p>
+        <h2 class="sc-display">Kala namak. Fitkari. Ek mishran.</h2>
+        <p>Vastura mein kala namak aur fitkari ka mishran hai. Do cheezein jo har Indian ghar pehchaanta hai, ab ek floor cleaner mein. Chandan ya kapur ki khushbu ke saath.</p>
+        <blockquote>“Central India ka pehla Vastu Phenyl.”<cite>EHN</cite></blockquote>
+      </div>
+      <div class="duo">
+        <figure>
+          <div class="tile tile--namak" data-sc-reveal="up" data-sc-reveal-at="0.08 0.5">
+            <img src="assets/kalanamak.webp" width="1100" height="484" alt="Kala namak ke daane" loading="lazy">
+          </div>
+          <figcaption>Kala namak <span class="dev" lang="hi">काला नमक</span></figcaption>
+        </figure>
+        <figure>
+          <div class="tile tile--fitkari" data-sc-reveal="up" data-sc-reveal-at="0.18 0.62">
+            <img src="assets/fitkari.webp" width="1100" height="695" alt="Fitkari ke safed patthar" loading="lazy">
+          </div>
+          <figcaption>Fitkari <span class="dev" lang="hi">फिटकरी</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · THE RITUAL: the pour plays under your hand. The only clip on the page. -->
+  <section class="pour" data-sc-act="scrub" data-sc-span="2.6" data-sc-dwell="0.32" data-sc-drift="#EADCC9">
+    <div data-sc-stage>
+      <img class="sc-stage__poster" src="assets/pour-poster.webp" width="1920" height="1080" alt="Steel ki balti mein Vastura daalte hue haath">
+      <video data-sc-scrub data-sc-src="assets/pour.mp4" data-sc-src-mobile="assets/pour-m.mp4" muted playsinline></video>
+      <div class="sc-scrim sc-scrim--trail" aria-hidden="true"></div>
+      <div class="sc-copy sc-copy--trail" data-sc-cue="0.1 0.88">
+        <h2 class="sc-display" data-sc-kinetic="lines">Bas pochhe ke paani mein milaiye.</h2>
+        <p>Aur poore ghar mein pochha laga dijiye. Bas itna hi.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · PEAK + SIGNATURE: the floor draws the vastu mandala, the bottle lands at the centre -->
+  <section class="mandala" data-sc-act="pin" data-sc-span="4.4" data-sc-drift="#EFEBE5" aria-label="Vastu mandala">
+    <div data-sc-stage>
+      <img class="mandala__floor" src="assets/marble.webp" width="2400" height="1350" alt="" aria-hidden="true" loading="lazy">
+      <div class="mandala__wash" aria-hidden="true"></div>
+
+      <div class="board" aria-hidden="true">
+        <svg viewBox="0 0 900 900" preserveAspectRatio="none">
+          <rect class="ln ln--g" x="6" y="6" width="888" height="888" pathLength="1"/>
+          <rect class="ln ln--o" x="6" y="6" width="888" height="888" pathLength="1"/>
+          <line class="ln ln--i" x1="300" y1="6" x2="300" y2="894" pathLength="1"/>
+          <line class="ln ln--i" x1="600" y1="894" x2="600" y2="6" pathLength="1"/>
+          <line class="ln ln--i" x1="894" y1="300" x2="6" y2="300" pathLength="1"/>
+          <line class="ln ln--i" x1="6" y1="600" x2="894" y2="600" pathLength="1"/>
+        </svg>
+        <div class="cells">
+          <div class="cell" style="--t:.58"><span class="dev">वायव्य</span><small>Vayavya · NW</small></div>
+          <div class="cell" style="--t:.62"><span class="dev">उत्तर</span><small>Uttar · N</small></div>
+          <div class="cell" style="--t:.34"><span class="dev">ईशान</span><small>Ishaan · NE</small></div>
+          <div class="cell" style="--t:.54"><span class="dev">पश्चिम</span><small>Paschim · W</small></div>
+          <div class="cell cell--c" style="--t:.7"><span class="dev">ब्रह्मस्थान</span><small>Brahmasthan</small></div>
+          <div class="cell" style="--t:.38"><span class="dev">पूर्व</span><small>Purva · E</small></div>
+          <div class="cell" style="--t:.50"><span class="dev">नैऋत्य</span><small>Nairutya · SW</small></div>
+          <div class="cell" style="--t:.46"><span class="dev">दक्षिण</span><small>Dakshin · S</small></div>
+          <div class="cell" style="--t:.42"><span class="dev">आग्नेय</span><small>Agneya · SE</small></div>
+        </div>
+        <span class="ring"></span>
+        <img class="lander" src="assets/sandal-1l.webp" width="488" height="1500" alt="">
+      </div>
+
+      <div class="mandala__copy">
+        <div data-sc-cue="0 0.32 0 0.1">
+          <h2 class="sc-display">Har disha ka khayal.</h2>
+          <p>Vastu ke hisaab se ghar mein aath dishayein hain, aur beech ka ek hissa.</p>
+        </div>
+        <div data-sc-cue="0.32 0.66 0.12 0.12">
+          <h2 class="sc-display">Ishaan se Uttar tak, <span class="dev">हर कोना</span>.</h2>
+          <p>Pochha jahan jaata hai, Vastura wahan jaata hai.</p>
+        </div>
+        <div data-sc-cue="0.68 1 0.12 0.08">
+          <h2 class="sc-display">Aur beech mein, Brahmasthan.</h2>
+          <p>Ghar ka dil. Wahin se shuruaat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · RANGE: two fragrances, two sizes, travelling sideways -->
+  <section class="range" data-sc-act="pan" data-sc-span="5.4" data-sc-drift="#F4EBDD" aria-label="Vastura range">
+    <div data-sc-stage>
+      <div class="rail" data-sc-pan="0.04">
+        <div class="rail__lead sc-stack">
+          <h2 class="sc-display">Do khushbu. Do size.</h2>
+          <p>Sandal Fresh mein chandan, Camphor Fresh mein kapur. 1 litre bottle, aur bade ghar ke liye 5 litre can.</p>
+        </div>
+        <article class="sku sku--chandan">
+          <img class="sku__ing" src="assets/sandal.webp" width="1000" height="558" alt="" loading="lazy">
+          <img class="sku__pack" src="assets/sandal-1l.webp" width="488" height="1500" alt="Vastura Sandal Fresh 1 litre" loading="lazy">
+          <div class="sku__meta"><div><h3>Sandal Fresh</h3><span>Chandan</span></div><span class="size">1 L</span></div>
+        </article>
+        <article class="sku sku--kapur">
+          <img class="sku__ing" src="assets/camphor.webp" width="1000" height="688" alt="" loading="lazy">
+          <img class="sku__pack" src="assets/camphor-1l.webp" width="488" height="1500" alt="Vastura Camphor Fresh 1 litre" loading="lazy">
+          <div class="sku__meta"><div><h3>Camphor Fresh</h3><span>Kapur</span></div><span class="size">1 L</span></div>
+        </article>
+        <article class="sku sku--chandan sku--can">
+          <img class="sku__ing" src="assets/sandal.webp" width="1000" height="558" alt="" loading="lazy">
+          <img class="sku__pack" src="assets/sandal-5l.webp" width="605" height="1400" alt="Vastura Sandal Fresh 5 litre can" loading="lazy">
+          <div class="sku__meta"><div><h3>Sandal Fresh</h3><span>Chandan</span></div><span class="size">5 L</span></div>
+        </article>
+        <article class="sku sku--kapur sku--can">
+          <img class="sku__ing" src="assets/camphor.webp" width="1000" height="688" alt="" loading="lazy">
+          <img class="sku__pack" src="assets/camphor-5l.webp" width="605" height="1400" alt="Vastura Camphor Fresh 5 litre can" loading="lazy">
+          <div class="sku__meta"><div><h3>Camphor Fresh</h3><span>Kapur</span></div><span class="size">5 L</span></div>
+        </article>
+        <div class="rail__note">
+          <p>Dono mein kala namak aur fitkari. Khushbu aapki pasand.</p>
+          <a href="#order">Order karein</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · COMMITMENT: the toran at the door, one call to action -->
+  <section id="order" class="close" data-sc-act="pin" data-sc-span="1.3" data-sc-drift="#EFDDC4">
+    <div data-sc-stage class="close__stage" data-sc-spotlight>
+      <img class="close__toran" src="assets/toran.webp" width="2400" height="889" alt="" aria-hidden="true" loading="lazy">
+      <div class="close__inner">
+        <h2 class="sc-display" data-sc-cue="0.04" data-sc-kinetic="lines">Ab ghar saaf bhi lagta hai. <em>Aur shuddh bhi.</em></h2>
+        <p class="quote" data-sc-cue="0.08">Vastura, Vastu Dosh Nashak Cleaner. Sandal Fresh aur Camphor Fresh.</p>
+        <a class="cta" href="tel:+917089031212" data-sc-magnet="0.26" data-sc-cue="0.06" data-sc-rise="0">Order karein</a>
+        <div class="close__contact" data-sc-cue="0.1">
+          <a href="tel:+917089031212">+91 70890 31212</a>
+          <a href="mailto:hello@kedvasshygieneproducts.com">hello@kedvasshygieneproducts.com</a>
+        </div>
+      </div>
+      <footer class="foot">
+        <span><img src="assets/ehn-logo.webp" width="34" height="34" alt="">EHN · Everyday Hygienic Need. Bring EHN. Bring Hygiene.</span>
+        <span><a href="https://www.kedvasshygieneproducts.com/" style="color:inherit">kedvasshygieneproducts.com</a> · © 2026</span>
+      </footer>
+    </div>
+  </section>
+
+</main>
+
+<script src="scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
+</body>
+</html>
