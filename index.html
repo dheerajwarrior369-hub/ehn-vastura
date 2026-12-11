@@ -16,7 +16,7 @@
 <link rel="icon" href="assets/ehn-logo.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Mukta:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Mukta:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/hero-bg.webp">
 <link rel="preload" as="image" href="assets/sandal-1l.webp">
 <link rel="stylesheet" href="scrollcraft.css">
@@ -28,7 +28,7 @@
     --sc-ink-soft:   #6B4E3B;
     --sc-accent:     #B5521B;
     --sc-accent-ink: #FFF7EC;
-    --sc-font-display: "Fraunces", Georgia, serif;
+    --sc-font-display: "DM Serif Display", Georgia, serif;
     --sc-font-text:    "Mukta", system-ui, sans-serif;
     --sc-shadow-color: 25 45% 22%;
     --dev: "Tiro Devanagari Hindi", "Mukta", serif;
@@ -39,8 +39,8 @@
   html { background: var(--sc-canvas); }
   body { color: var(--sc-ink); font-family: var(--sc-font-text); }
   .dev { font-family: var(--dev); font-weight: 400; letter-spacing: 0; }
-  .sc-display { font-variation-settings: "opsz" 120; font-weight: 420; }
-  .sc-display em { font-style: italic; font-weight: 360; color: var(--sc-accent); }
+  .sc-display { font-weight: 400; letter-spacing: -0.012em; line-height: 1.04; }
+  .sc-display em { font-style: italic; font-weight: 400; color: var(--sc-accent); }
   .sc-grain { opacity: .035; }
   img { max-width: 100%; height: auto; }
 
@@ -52,10 +52,13 @@
     pointer-events: none;
   }
   .bar > * { pointer-events: auto; }
-  .mark { display: flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--sc-ink); }
+  .bar::before { content: ""; position: absolute; inset: 0 0 -1.6rem 0; z-index: -1; pointer-events: none;
+    background: linear-gradient(180deg, rgb(244 235 221 / .94) 0%, rgb(244 235 221 / .8) 58%, rgb(244 235 221 / 0) 100%); }
+  .mark { display: flex; align-items: center; gap: .8rem; text-decoration: none; color: var(--sc-ink); }
+  .mark .mark__vastura { width: auto; height: 34px; border-radius: 0; box-shadow: none; margin-top: 4px; }
+  .mark i { width: 1px; height: 30px; background: var(--sc-hairline-strong); }
   .mark img { width: 44px; height: 44px; border-radius: 50%; box-shadow: var(--sc-e1); }
-  .mark span { font-family: var(--sc-font-display); font-style: italic; font-size: 1.35rem; font-weight: 500; letter-spacing: -.01em; }
-  .bar__cta {
+    .bar__cta {
     font: 600 var(--sc-t-sm)/1 var(--sc-font-text); letter-spacing: .02em;
     color: var(--sc-accent-ink); background: var(--sc-accent);
     padding: .8rem 1.15rem .72rem; border-radius: var(--sc-r-pill); text-decoration: none;
@@ -96,7 +99,10 @@
   .hero__floor { position: absolute; inset: auto 0 0 0; height: 22vh; z-index: 3;
     background: linear-gradient(to top, rgb(239 228 211 / .9), transparent); pointer-events: none; }
   .hero__copy { left: var(--sc-gutter); top: clamp(6.5rem, 17vh, 11rem); bottom: auto; max-width: min(36rem, 40vw); z-index: 5; }
-  .hero__copy .kicker { font: 600 var(--sc-t-xs)/1.3 var(--sc-font-text); letter-spacing: var(--sc-track-wide); text-transform: uppercase; color: var(--sc-ink-soft); margin: 0 0 1.1rem; }
+  .lockup { display: flex; align-items: flex-start; gap: .2rem; margin: 0 0 .5rem -.2rem; }
+  .lockup img { height: clamp(3.6rem, 2rem + 4.4vw, 6.6rem); width: auto; filter: drop-shadow(0 2px 0 rgb(255 248 238 / .9)) drop-shadow(0 6px 14px rgb(120 60 20 / .18)); }
+  .lockup sup { font: 600 .62rem/1 var(--sc-font-text); color: #C4651E; margin-top: .5rem; }
+  .hero__copy .kicker { font: 600 var(--sc-t-xs)/1.3 var(--sc-font-text); letter-spacing: var(--sc-track-wide); text-transform: uppercase; color: #5A3B26; margin: 0 0 1.4rem; }
   .hero__copy h1 { font-size: clamp(3.4rem, 1.4rem + 6vw, 7.8rem); }
   .hero__copy .lede { margin: 1.4rem 0 0; font-size: var(--sc-t-lg); line-height: 1.45; color: var(--sc-ink-soft); max-width: 30ch; }
   .hero__copy .lede .dev { color: var(--sc-ink); }
@@ -115,7 +121,7 @@
   .hook small { display: block; font: 500 var(--sc-t-lg)/1.3 var(--sc-font-text); color: var(--sc-ink-soft); margin-bottom: 1rem; }
   .hook__q { display: block; font-family: var(--dev); font-size: clamp(3rem, 1rem + 6.4vw, 7.6rem); line-height: 1.12; color: var(--sc-accent); margin: .6rem 0 .4rem; }
   .hook__qlat { font: italic 400 var(--sc-t-lg)/1.2 var(--sc-font-display); color: var(--sc-ink-soft); }
-  .hook__sprig { position: absolute; z-index: 1; width: clamp(12rem, 20vw, 22rem); max-width: none; opacity: .95;
+  .hook__sprig { position: absolute; z-index: 1; width: clamp(15rem, 25vw, 26rem); max-width: none; opacity: .95;
     right: 5vw; bottom: 4vh; rotate: 12deg; --sw: clamp(0, calc((var(--sc-p, 0) - .3) / .2), 1);
     transform: translate3d(calc(var(--sw) * -68vw), calc(var(--sc-p, 0) * -4vh), 0) rotate(calc(var(--sw) * -24deg)); filter: drop-shadow(0 16px 20px rgb(60 30 10 / .2)); }
 
@@ -132,9 +138,9 @@
   .duo figure:nth-child(2) { margin-top: clamp(3rem, 8vw, 8rem); }
   .tile { position: relative; aspect-ratio: 4 / 5; border-radius: var(--sc-r-lg); overflow: hidden; display: grid; place-items: center; box-shadow: var(--sc-e2); }
   .tile--namak { background: radial-gradient(120% 90% at 30% 20%, #F3E2CF, #D9B9A0); }
-  .tile--fitkari { background: radial-gradient(120% 90% at 70% 20%, #F4F1EB, #CFC9C0); }
+  .tile--fitkari { background: radial-gradient(120% 90% at 70% 20%, #CDB9A2, #8E765F); }
   .tile img { width: 92%; filter: drop-shadow(0 22px 22px rgb(50 25 10 / .28)); }
-  .duo figcaption { margin-top: .9rem; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font: 500 var(--sc-t-lg)/1.2 var(--sc-font-display); }
+  .duo figcaption { margin-top: .9rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .2rem .8rem; font: 400 var(--sc-t-lg)/1.2 var(--sc-font-display); }
   .duo figcaption .dev { font-size: var(--sc-t-lg); color: var(--sc-ink-soft); }
 
   /* ---------- 4 · pour: the one scrub ---------- */
@@ -173,21 +179,24 @@
   .cell .dev { font-size: clamp(1.1rem, .7rem + 1.3vw, 2rem); line-height: 1.1; color: #4A2A18; transform: translateY(calc((1 - var(--on)) * 10px)); }
   .cell small { font: 600 clamp(.62rem, .5rem + .3vw, .78rem)/1.2 var(--sc-font-text); letter-spacing: .14em; text-transform: uppercase; color: #7A5A45; }
   .cell--c { --on: var(--land); }
-  .cell--c .dev, .cell--c small { position: relative; z-index: 2; translate: 0 calc(var(--s) * .13); }
+  .cell--c { align-content: end; padding-bottom: calc(var(--s) * .018); gap: 0;
+    background: radial-gradient(58% 58% at 50% 46%, rgb(255 214 150 / calc(var(--land) * .75)), transparent 74%); }
+  .cell--c .dev, .cell--c small { position: relative; z-index: 4; }
+  .cell--c .dev { font-size: clamp(.95rem, .6rem + 1vw, 1.55rem); color: var(--sc-accent); }
   .lander {
-    position: absolute; z-index: 3; left: 50%; top: 50%; height: calc(var(--s) * .44); width: auto; max-width: none;
-    translate: -50% -58%;
+    position: absolute; z-index: 3; left: 50%; top: 50%; height: calc(var(--s) * .2); width: auto; max-width: none;
+    translate: -50% -72%;
     opacity: clamp(0, calc(var(--land) * 3), 1);
-    transform: translate3d(0, calc((1 - var(--land)) * -46vh), 0) scale(calc(1.7 - var(--land) * .7)) rotate(calc(-38deg + var(--land) * 18deg));
-    filter: drop-shadow(calc(var(--land) * 18px) calc(var(--land) * 22px) calc(8px + var(--land) * 10px) rgb(50 25 10 / calc(.15 + var(--land) * .25)));
+    transform: translate3d(0, calc((1 - var(--land)) * -52vh), 0) scale(calc(1.9 - var(--land) * .9)) rotate(calc((1 - var(--land)) * -28deg));
+    filter: drop-shadow(calc(var(--land) * 6px) calc(var(--land) * 10px) calc(6px + var(--land) * 6px) rgb(50 25 10 / calc(.12 + var(--land) * .28)));
   }
-  .ring { position: absolute; z-index: 1; left: 50%; top: 50%; width: calc(var(--s) * .3); aspect-ratio: 1; translate: -50% -50%;
+  .ring { position: absolute; z-index: 1; left: 50%; top: 50%; width: calc(var(--s) * .3); aspect-ratio: 1; translate: -50% -52%;
     border-radius: 50%; border: 2px solid rgb(181 82 27 / .55); opacity: calc(var(--land) * (1 - clamp(0, calc((var(--m) - .86) / .1), 1)));
     scale: calc(.6 + var(--land) * 1.1); }
   .mandala__copy { position: absolute; z-index: 4; left: var(--sc-gutter); top: 50%; translate: 0 -50%; width: min(30rem, 34vw); }
   .mandala__copy > div { position: absolute; left: 0; top: 50%; translate: 0 -50%; width: 100%; }
-  .mandala__copy h2 { font-size: var(--sc-t-2xl); }
-  .mandala__copy p { margin: 1rem 0 0; font-size: var(--sc-t-base); line-height: var(--sc-leading-body); color: var(--sc-ink-soft); }
+  .mandala__copy h2 { font-size: clamp(2.2rem, 1.3rem + 2.6vw, 3.9rem); }
+  .mandala__copy p { margin: 1.1rem 0 0; font-size: var(--sc-t-lg); line-height: var(--sc-leading-body); color: var(--sc-ink-soft); }
   .mandala__copy .dev { color: var(--sc-accent); }
 
   /* ---------- 6 · range: lateral rail ---------- */
@@ -205,7 +214,7 @@
   .sku--can .sku__pack { height: 62%; top: 9%; }
   .sku__meta { position: relative; z-index: 3; display: flex; justify-content: space-between; align-items: end; gap: 1rem;
     background: rgb(255 250 243 / .82); backdrop-filter: blur(8px); border-radius: var(--sc-r-md); padding: .9rem 1rem; }
-  .sku h3 { margin: 0; font: 500 var(--sc-t-xl)/1 var(--sc-font-display); letter-spacing: -.01em; }
+  .sku h3 { margin: 0; font: 400 var(--sc-t-xl)/1.05 var(--sc-font-display); letter-spacing: 0; }
   .sku h3 + span { display: block; margin-top: .35rem; font-size: var(--sc-t-sm); color: var(--sc-ink-soft); }
   .sku .size { font: 600 var(--sc-t-lg)/1 var(--sc-font-text); white-space: nowrap; }
   .sku--kapur .size { color: var(--kapur-ink); }
@@ -217,10 +226,11 @@
   /* ---------- 7 · close: the toran, the call ---------- */
   .close { background: linear-gradient(180deg, #F2E3CD, #EBD5B8); }
   .close__stage { display: grid; place-items: center; }
-  .close__toran { position: absolute; z-index: 1; top: 0; left: 50%; translate: -50% -42%; width: 104vw; max-width: none; pointer-events: none;
+  .close__toran { position: absolute; z-index: 1; top: 0; left: 50%; translate: -50% -50%; width: 104vw; max-width: none; pointer-events: none;
     filter: drop-shadow(0 18px 18px rgb(70 30 5 / .22)); }
-  .close__inner { position: relative; z-index: 2; text-align: center; max-width: 56rem; padding: max(25vw, 15vh) var(--sc-gutter) 9vh; }
-  .close h2 { font-size: var(--sc-t-3xl); }
+  .close__inner { position: relative; z-index: 2; text-align: center; max-width: 56rem; padding: max(19vw, 14vh) var(--sc-gutter) 11vh; }
+  .close__logo { height: clamp(3.6rem, 2.2rem + 3vw, 5.4rem); width: auto; margin: 0 auto 1rem; display: block; }
+  .close h2 { font-size: clamp(2.4rem, 1.5rem + 2.8vw, 4.2rem); }
   .close .quote { margin: 1.4rem auto 2.2rem; color: var(--sc-ink-soft); font-size: var(--sc-t-lg); }
   .cta { display: inline-flex; align-items: center; gap: .8rem; font: 600 var(--sc-t-lg)/1 var(--sc-font-text); color: var(--sc-accent-ink); background: var(--sc-accent);
     padding: 1.15rem 1.8rem 1.05rem; border-radius: var(--sc-r-pill); text-decoration: none; box-shadow: var(--sc-e3); }
@@ -233,7 +243,10 @@
 
   /* ---------- phones: their own composition ---------- */
   @media (max-width: 860px) {
-    .mark span { font-size: 1.15rem; }
+    .hero [data-sc-stage]::after { content: ""; position: absolute; inset: 0 0 50% 0; z-index: 4; pointer-events: none;
+      background: linear-gradient(180deg, rgb(244 235 221 / .92) 0%, rgb(244 235 221 / .78) 60%, rgb(244 235 221 / 0) 100%); }
+    .mark .mark__vastura { height: 28px; }
+    .mark i { height: 26px; }
     .mark img { width: 38px; height: 38px; }
     .bar__cta { padding: .7rem .95rem .62rem; }
     .hero__bg { object-position: 64% 60%; }
@@ -249,6 +262,7 @@
     .hook__sprig { width: 40vw; right: 4vw; bottom: 4vh; opacity: .95; }
     .hook__q { font-size: clamp(2.6rem, 12vw, 4rem); }
     .inside__grid { grid-template-columns: 1fr; }
+    .duo figcaption, .duo figcaption .dev { font-size: 1.05rem; white-space: nowrap; }
     .pour .sc-stage__poster, .pour video { object-position: 34% 50%; }
     .pour .sc-copy--trail { top: auto; bottom: 7vh; translate: none; max-width: none; left: var(--sc-gutter); text-align: left; }
     .pour p { margin-left: 0; }
@@ -272,7 +286,7 @@
     .board { --d1: 1; --d2: 1; --land: 1; rotate: none; }
     .cell { --on: 1; }
     .ring { display: none; }
-    .lander { transform: rotate(-20deg); }
+    .lander { transform: none; }
     .hook__sprig { transform: none; }
   }
 </style>
@@ -285,7 +299,8 @@
 <header class="bar">
   <a class="mark" href="#top" aria-label="EHN Vastura, top of page">
     <img src="assets/ehn-logo.webp" width="44" height="44" alt="EHN, Everyday Hygienic Need">
-    <span>Vastura</span>
+    <i aria-hidden="true"></i>
+    <img class="mark__vastura" src="assets/vastura-logo.webp" width="871" height="299" alt="Vastura">
   </a>
   <a class="bar__cta" href="#order">Order karein</a>
 </header>
@@ -304,7 +319,8 @@
       <img class="hero__fg" src="assets/diya.webp" width="1100" height="598" alt="" aria-hidden="true">
 
       <div class="sc-copy hero__copy" data-sc-cue="0 0.62 0">
-        <p class="kicker">EHN Vastura · Vastu Dosh Nashak Cleaner</p>
+        <div class="lockup"><img src="assets/vastura-logo.webp" width="871" height="299" alt="Vastura"><sup>TM</sup></div>
+        <p class="kicker">Vastu Dosh Nashak Cleaner · by EHN</p>
         <h1 class="sc-display" data-sc-kinetic="lines">Saaf bhi. <em>Shuddh</em> bhi.</h1>
         <p class="lede">Kala namak aur fitkari wala floor cleaner. <span class="dev">साफ़ भी, शुद्ध भी।</span></p>
       </div>
@@ -454,6 +470,7 @@
     <div data-sc-stage class="close__stage" data-sc-spotlight>
       <img class="close__toran" src="assets/toran.webp" width="2400" height="889" alt="" aria-hidden="true" loading="lazy">
       <div class="close__inner">
+        <img class="close__logo" src="assets/vastura-logo.webp" width="871" height="299" alt="Vastura" loading="lazy" data-sc-cue="0.02">
         <h2 class="sc-display" data-sc-cue="0.04" data-sc-kinetic="lines">Ab ghar saaf bhi lagta hai. <em>Aur shuddh bhi.</em></h2>
         <p class="quote" data-sc-cue="0.08">Vastura, Vastu Dosh Nashak Cleaner. Sandal Fresh aur Camphor Fresh.</p>
         <a class="cta" href="tel:+917089031212" data-sc-magnet="0.26" data-sc-cue="0.06" data-sc-rise="0">Order karein</a>
