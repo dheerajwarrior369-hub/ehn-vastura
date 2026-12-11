@@ -533,7 +533,7 @@
 <script src="scrollcraft.js"></script>
 <script>ScrollCraft.mount(document.body);</script>
 <script>
-/* Ambient music: very quiet, starts on the visitor's first tap or key, never on load.
+/* Tanpura drone in C#: very quiet, starts on the visitor's first tap or key, never on load.
    Web Audio so the loop is gapless and the volume works on iPhone. Choice is remembered. */
 (() => {
   const btn = document.querySelector('.snd'); if (!btn) return;
@@ -546,14 +546,15 @@
     if (ctx.state !== 'running') { const b = ctx.createBuffer(1, 1, 22050), s = ctx.createBufferSource(); s.buffer = b; s.connect(ctx.destination); s.start(0); }
     return ctx.resume();
   };
-  const load = () => loading || (loading = fetch('assets/vastura-ambient.mp3').then(r => r.arrayBuffer())
+  const load = () => loading || (loading = fetch('assets/vastura-tanpura.mp3').then(r => r.arrayBuffer())
     .then(b => new Promise((ok, no) => ctx.decodeAudioData(b, ok, no))).then(b => (buf = b)));
   const ramp = (v, sec) => { const t = ctx.currentTime, g = gain.gain; g.cancelScheduledValues(t); g.setValueAtTime(g.value, t); g.linearRampToValueAtTime(v, t + sec); };
   async function play() {
     on = true; ui(); unlock();
     try { await load(); } catch (e) { on = false; ui(); return; }
     if (!on) return;
-    if (!src) { src = ctx.createBufferSource(); src.buffer = buf; src.loop = true; src.loopStart = 0.06; src.loopEnd = buf.duration - 0.03; src.connect(gain); src.start(0, 0.06); }
+    if (!src) { const LEN = 58.8, pad = buf.duration - LEN > 0.005 ? 1105 / 44100 : 0;  /* skip MP3 encoder delay if the browser kept it */
+      src = ctx.createBufferSource(); src.buffer = buf; src.loop = true; src.loopStart = pad; src.loopEnd = pad + LEN; src.connect(gain); src.start(0, pad); }
     ramp(LEVEL, 4);
   }
   function stop() { on = false; ui(); if (ctx) ramp(0, 0.9); }

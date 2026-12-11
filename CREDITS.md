@@ -1,5 +1,4 @@
 # Credits
 
-- Background music: "Meditation Flute (No Copyright)" by MiroMaxMusic, Pixabay
-  (https://pixabay.com/music/meditationspiritual-meditation-flute-no-copyright-643183/),
-  used under the Pixabay Content License. Trimmed to a 96 s seamless loop.
+- Background music: tanpura drone in C# (Pa–Sa–Sa–low Sa), synthesised for this site.
+  No third-party recording is used.
