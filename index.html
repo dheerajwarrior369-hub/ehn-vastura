@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vastura by EHN · Saaf bhi. Shuddh bhi.</title>
-<meta name="description" content="EHN Vastura Vastu Dosh Nashak Cleaner. Kala namak aur fitkari ka mishran, Sandal Fresh aur Camphor Fresh mein. 1 litre aur 5 litre.">
+<meta name="description" content="EHN Vastura, Central India ka pehla Vastu Phenyl. Vastu Dosh Nashak Cleaner: kala namak aur fitkari ka mishran, Sandal Fresh (chandan) khushbu mein.">
 <meta property="og:title" content="Vastura by EHN · Saaf bhi. Shuddh bhi.">
-<meta property="og:description" content="Vastu Dosh Nashak Cleaner. Kala namak aur fitkari ka mishran.">
+<meta property="og:description" content="Central India ka pehla Vastu Phenyl. Kala namak aur fitkari ka mishran, chandan ki khushbu.">
 <meta property="og:image" content="https://dheerajwarrior369-hub.github.io/ehn-vastura/assets/og.jpg">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dheerajwarrior369-hub.github.io/ehn-vastura/">
@@ -33,8 +33,6 @@
     --sc-shadow-color: 25 45% 22%;
     --dev: "Tiro Devanagari Hindi", "Mukta", serif;
     --chandan: #F2C6A2;
-    --kapur:   #D5EBC8;
-    --kapur-ink: #2F5A1E;
   }
   html { background: var(--sc-canvas); }
   body { color: var(--sc-ink); font-family: var(--sc-font-text); }
@@ -58,13 +56,6 @@
   .mark .mark__vastura { width: auto; height: 34px; border-radius: 0; box-shadow: none; margin-top: 4px; }
   .mark i { width: 1px; height: 30px; background: var(--sc-hairline-strong); }
   .mark img { width: 44px; height: 44px; border-radius: 50%; box-shadow: var(--sc-e1); }
-    .bar__cta {
-    font: 600 var(--sc-t-sm)/1 var(--sc-font-text); letter-spacing: .02em;
-    color: var(--sc-accent-ink); background: var(--sc-accent);
-    padding: .8rem 1.15rem .72rem; border-radius: var(--sc-r-pill); text-decoration: none;
-    box-shadow: var(--sc-e2);
-  }
-  .bar__cta:hover { background: #9C4414; }
 
   /* ---------- 1 · hero: layered, pinned, camera leans in ---------- */
   .hero { --q: var(--sc-p, 0); background: #EFE4D3; }
@@ -101,7 +92,7 @@
   .hero__copy { left: var(--sc-gutter); top: clamp(6.5rem, 17vh, 11rem); bottom: auto; max-width: min(36rem, 40vw); z-index: 5; }
   .lockup { display: flex; align-items: flex-start; gap: .2rem; margin: 0 0 .5rem -.2rem; }
   .lockup img { height: clamp(3.6rem, 2rem + 4.4vw, 6.6rem); width: auto; filter: drop-shadow(0 2px 0 rgb(255 248 238 / .9)) drop-shadow(0 6px 14px rgb(120 60 20 / .18)); }
-  .lockup sup { font: 600 .62rem/1 var(--sc-font-text); color: #C4651E; margin-top: .5rem; }
+  .lockup sup { font: 600 .62rem/1 var(--sc-font-text); color: #9E4A14; margin-top: .5rem; }
   .hero__copy .kicker { font: 600 var(--sc-t-xs)/1.3 var(--sc-font-text); letter-spacing: var(--sc-track-wide); text-transform: uppercase; color: #5A3B26; margin: 0 0 1.4rem; }
   .hero__copy h1 { font-size: clamp(3.4rem, 1.4rem + 6vw, 7.8rem); }
   .hero__copy .lede { margin: 1.4rem 0 0; font-size: var(--sc-t-lg); line-height: 1.45; color: var(--sc-ink-soft); max-width: 30ch; }
@@ -113,17 +104,6 @@
   }
   .hero__note b { display: block; font: 500 var(--sc-t-lg)/1.15 var(--sc-font-display); color: var(--sc-ink); margin-bottom: .2rem; }
 
-  /* ---------- 2 · hook: type assembles on a held ground ---------- */
-  .hook { background: #E9D4BA; }
-  .hook__a, .hook__b { position: absolute; z-index: 2; }
-  .hook__a { left: var(--sc-gutter); top: 50%; translate: 0 -50%; max-width: min(56rem, 80vw); }
-  .hook__b { right: var(--sc-gutter); top: 50%; translate: 0 -50%; max-width: min(50rem, 82vw); text-align: right; }
-  .hook small { display: block; font: 500 var(--sc-t-lg)/1.3 var(--sc-font-text); color: var(--sc-ink-soft); margin-bottom: 1rem; }
-  .hook__q { display: block; font-family: var(--dev); font-size: clamp(3rem, 1rem + 6.4vw, 7.6rem); line-height: 1.12; color: var(--sc-accent); margin: .6rem 0 .4rem; }
-  .hook__qlat { font: italic 400 var(--sc-t-lg)/1.2 var(--sc-font-display); color: var(--sc-ink-soft); }
-  .hook__sprig { position: absolute; z-index: 1; width: clamp(15rem, 25vw, 26rem); max-width: none; opacity: .95;
-    right: 5vw; bottom: 4vh; rotate: 12deg; --sw: clamp(0, calc((var(--sc-p, 0) - .3) / .2), 1);
-    transform: translate3d(calc(var(--sw) * -68vw), calc(var(--sc-p, 0) * -4vh), 0) rotate(calc(var(--sw) * -24deg)); filter: drop-shadow(0 16px 20px rgb(60 30 10 / .2)); }
 
   /* ---------- 3 · inside: reading section + wipes ---------- */
   .inside { padding-block: clamp(3rem, 7vw, 7rem) var(--sc-section); }
@@ -144,11 +124,6 @@
   .duo figcaption .dev { font-size: var(--sc-t-lg); color: var(--sc-ink-soft); }
 
   /* ---------- 4 · pour: the one scrub ---------- */
-  .pour .sc-stage__poster, .pour video { object-position: 42% 50%; }
-  .pour .sc-copy--trail { max-width: min(30rem, 36vw); bottom: auto; top: 50%; translate: 0 -50%; }
-  .pour h2 { font-size: var(--sc-t-3xl); }
-  .pour p { margin: 1.2rem 0 0 auto; font-size: var(--sc-t-lg); line-height: 1.45; color: var(--sc-ink-soft); max-width: 26ch; }
-  .pour .sc-scrim--trail { --sc-scrim-a: 86%; }
 
   /* ---------- 5 · mandala: the peak, the signature ---------- */
   .mandala { --m: var(--sc-p, 0); background: #EFEBE5; }
@@ -199,29 +174,6 @@
   .mandala__copy p { margin: 1.1rem 0 0; font-size: var(--sc-t-lg); line-height: var(--sc-leading-body); color: var(--sc-ink-soft); }
   .mandala__copy .dev { color: var(--sc-accent); }
 
-  /* ---------- 6 · range: lateral rail ---------- */
-  .range { background: var(--sc-canvas); }
-  .rail { display: flex; gap: clamp(1rem, 2vw, 1.8rem); align-items: center; height: 100%; padding-inline: var(--sc-gutter); width: max-content; }
-  .rail__lead { width: min(26rem, 80vw); flex: none; }
-  .rail__lead h2 { font-size: var(--sc-t-3xl); }
-  .rail__lead p { margin-top: 1.2rem; color: var(--sc-ink-soft); font-size: var(--sc-t-lg); line-height: 1.45; }
-  .sku { flex: none; width: clamp(17rem, 24vw, 24rem); height: min(74vh, 44rem); border-radius: var(--sc-r-lg); position: relative; overflow: hidden;
-    display: flex; flex-direction: column; justify-content: flex-end; padding: 1.4rem; box-shadow: var(--sc-e2); }
-  .sku--chandan { background: linear-gradient(170deg, #F7DAC1, var(--chandan) 60%, #E5A97E); }
-  .sku--kapur { background: linear-gradient(170deg, #EAF5E2, var(--kapur) 60%, #A9D58F); }
-  .sku__ing { position: absolute; width: 78%; left: 50%; bottom: 25%; translate: -50% 0; max-width: none; filter: drop-shadow(0 14px 16px rgb(40 20 5 / .22)); z-index: 1; }
-  .sku__pack { position: absolute; left: 50%; top: 6%; height: 66%; width: auto; max-width: none; translate: -50% 0; z-index: 2; filter: drop-shadow(0 26px 24px rgb(40 20 5 / .3)); }
-  .sku--can .sku__pack { height: 62%; top: 9%; }
-  .sku__meta { position: relative; z-index: 3; display: flex; justify-content: space-between; align-items: end; gap: 1rem;
-    background: rgb(255 250 243 / .82); backdrop-filter: blur(8px); border-radius: var(--sc-r-md); padding: .9rem 1rem; }
-  .sku h3 { margin: 0; font: 400 var(--sc-t-xl)/1.05 var(--sc-font-display); letter-spacing: 0; }
-  .sku h3 + span { display: block; margin-top: .35rem; font-size: var(--sc-t-sm); color: var(--sc-ink-soft); }
-  .sku .size { font: 600 var(--sc-t-lg)/1 var(--sc-font-text); white-space: nowrap; }
-  .sku--kapur .size { color: var(--kapur-ink); }
-  .sku--chandan .size { color: var(--sc-accent); }
-  .rail__note { flex: none; width: min(22rem, 78vw); padding-right: 4vw; }
-  .rail__note p { font: italic 400 var(--sc-t-xl)/1.25 var(--sc-font-display); margin: 0 0 1.4rem; }
-  .rail__note a { color: var(--sc-accent); font-weight: 600; text-underline-offset: 4px; }
 
   /* ---------- 7 · close: the toran, the call ---------- */
   .close { background: linear-gradient(180deg, #F2E3CD, #EBD5B8); }
@@ -247,19 +199,163 @@
   .foot__meta { justify-self: end; display: flex; align-items: center; gap: .9rem; }
   .foot__meta a { color: inherit; text-underline-offset: 3px; }
   .bar__end { display: flex; align-items: center; gap: .6rem; }
-  .snd { width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--sc-hairline-strong); background: rgb(255 250 243 / .78);
-    backdrop-filter: blur(6px); display: inline-flex; align-items: center; justify-content: center; gap: 3px; cursor: pointer; padding: 0; box-shadow: var(--sc-e1); }
-  .snd span { width: 3px; height: 16px; border-radius: 2px; background: #8A6A55; transform-origin: 50% 100%; transition: transform .4s ease, background .4s ease; }
-  .snd span:nth-child(1) { transform: scaleY(.4); } .snd span:nth-child(2) { transform: scaleY(.85); }
-  .snd span:nth-child(3) { transform: scaleY(.6); } .snd span:nth-child(4) { transform: scaleY(.3); }
-  .snd.is-on span { background: var(--sc-accent); }
-  .snd.is-on span { animation: snd 1.1s ease-in-out infinite alternate; }
-  .snd.is-on span:nth-child(2) { animation-delay: -.35s; } .snd.is-on span:nth-child(3) { animation-delay: -.7s; } .snd.is-on span:nth-child(4) { animation-delay: -.2s; }
-  @keyframes snd { from { transform: scaleY(.3); } to { transform: scaleY(1); } }
-  @media (prefers-reduced-motion: reduce) { .snd.is-on span { animation: none; transform: scaleY(.8); } }
   .wa { width: 1.15em; height: 1.15em; flex: none; }
-  .bar__cta { display: inline-flex; align-items: center; gap: .45rem; }
   .cta__note { margin: .8rem 0 0; font-size: var(--sc-t-sm); color: var(--sc-ink-soft); }
+
+
+  /* ---------- rev 5: TM, sound toggle, claim, dock, cart, slide cue ---------- */
+  .tm { font: 600 .56rem/1 var(--sc-font-text); color: #9E4A14; letter-spacing: .02em; align-self: flex-start; margin: .1rem 0 0 .1rem; }
+  .mark .tm { margin-top: .15rem; }
+  .bar__end { display: flex; align-items: center; gap: .6rem; }
+  .snd { display: inline-flex; align-items: center; gap: .55rem; height: 42px; padding: 0 1rem 0 .85rem; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--sc-hairline-strong); background: rgb(255 250 243 / .9); backdrop-filter: blur(6px); box-shadow: var(--sc-e1);
+    font: 600 .9rem/1 var(--sc-font-text); color: var(--sc-ink); }
+  .snd:hover { background: #FFF; }
+  .snd__bars { display: inline-flex; align-items: flex-end; gap: 3px; height: 16px; }
+  .snd__bars i { width: 3px; height: 16px; border-radius: 2px; background: #9C8574; transform-origin: 50% 100%; transition: background .3s; }
+  .snd__bars i:nth-child(1) { transform: scaleY(.4); } .snd__bars i:nth-child(2) { transform: scaleY(.85); }
+  .snd__bars i:nth-child(3) { transform: scaleY(.6); }  .snd__bars i:nth-child(4) { transform: scaleY(.3); }
+  .snd:not(.is-on) .snd__bars { position: relative; }
+  .snd:not(.is-on) .snd__bars::after { content: ""; position: absolute; left: -3px; right: -3px; top: 50%; height: 2px; background: #9C8574; rotate: -40deg; border-radius: 2px; }
+  .snd.is-on { border-color: rgb(181 82 27 / .45); }
+  .snd.is-on .snd__bars i { background: var(--sc-accent); animation: snd 1.1s ease-in-out infinite alternate; }
+  .snd.is-on .snd__bars i:nth-child(2) { animation-delay: -.35s; } .snd.is-on .snd__bars i:nth-child(3) { animation-delay: -.7s; } .snd.is-on .snd__bars i:nth-child(4) { animation-delay: -.2s; }
+  @keyframes snd { from { transform: scaleY(.3); } to { transform: scaleY(1); } }
+
+  .claim { display: inline-flex; align-items: center; gap: .55rem; margin: .2rem 0 1rem; padding: .55rem 1.05rem .5rem .85rem; border-radius: 8px;
+    background: linear-gradient(100deg, #A64A16, #B9561C); color: #FFF7EC; box-shadow: 0 10px 24px -12px rgb(120 50 10 / .7);
+    font: 500 var(--sc-t-base)/1.15 var(--sc-font-text); letter-spacing: .01em; }
+  .claim b { font-weight: 600; }
+  .claim__star { color: #FFF7EC; font-size: .9em; }
+  .claim--sm { font-size: var(--sc-t-sm); margin: 0 0 1.2rem; }
+
+  .wa { width: 1.15em; height: 1.15em; flex: none; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; height: 3.1rem; padding: 0 1.4rem; border-radius: 999px; cursor: pointer;
+    font: 600 var(--sc-t-base)/1 var(--sc-font-text); text-decoration: none; border: 1.5px solid transparent; transition: background .2s, transform .2s; }
+  .btn:active { transform: translateY(1px); }
+  .btn--wa { background: #127A3A; color: #FFF; box-shadow: 0 12px 26px -14px rgb(10 90 40 / .9); }
+  .btn--wa:hover { background: #0D5F2E; }
+  .btn--cart { background: transparent; color: var(--sc-accent); border-color: var(--sc-accent); }
+  .btn--cart:hover { background: rgb(181 82 27 / .08); }
+  .cta--wa { background: #127A3A; }
+  .cta--wa:hover { background: #0D5F2E; }
+
+  .dock { position: fixed; z-index: 60; right: max(1.2rem, env(safe-area-inset-right)); bottom: max(1.2rem, env(safe-area-inset-bottom)); display: flex; align-items: center; gap: .6rem; }
+  .dock__order { display: inline-flex; align-items: center; gap: .55rem; height: 3.3rem; padding: 0 1.5rem 0 1.25rem; border-radius: 999px; text-decoration: none;
+    background: #127A3A; color: #FFF; font: 600 var(--sc-t-base)/1 var(--sc-font-text);
+    box-shadow: 0 14px 30px -12px rgb(8 80 35 / .75), 0 0 0 4px rgb(37 211 102 / .22); animation: dockGlow 2.6s ease-in-out infinite; }
+  .dock__order:hover { background: #0D5F2E; }
+  .dock__order .wa { width: 1.35em; height: 1.35em; }
+  @keyframes dockGlow { 50% { box-shadow: 0 14px 30px -12px rgb(8 80 35 / .75), 0 0 0 9px rgb(37 211 102 / .1); } }
+  .dock__cart { position: relative; width: 3.3rem; height: 3.3rem; border-radius: 50%; border: 1px solid var(--sc-hairline-strong); background: #FFF9F1; color: var(--sc-ink);
+    display: grid; place-items: center; cursor: pointer; box-shadow: var(--sc-e2, 0 10px 24px -12px rgb(60 30 10 / .4)); }
+  .dock__cart[hidden] { display: none; }
+  .dock__cart svg { width: 1.45rem; height: 1.45rem; }
+  .dock__n { position: absolute; top: -.2rem; right: -.2rem; min-width: 1.35rem; height: 1.35rem; padding: 0 .3rem; border-radius: 999px; background: var(--sc-accent); color: #FFF;
+    font: 600 .75rem/1.35rem var(--sc-font-text); text-align: center; }
+
+  .slide { position: fixed; z-index: 55; left: 50%; bottom: max(1.6rem, env(safe-area-inset-bottom)); translate: -50% 0; display: flex; flex-direction: column; align-items: center; gap: .25rem;
+    font: 600 var(--sc-t-xs)/1 var(--sc-font-text); letter-spacing: .16em; text-transform: uppercase; color: var(--sc-ink);
+    padding: .5rem .9rem .45rem; border-radius: 999px; background: rgb(255 248 238 / .78); backdrop-filter: blur(6px); transition: opacity .4s; pointer-events: none; }
+  .slide i { width: .7rem; height: .7rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; rotate: 45deg; animation: slideNudge 1.4s ease-in-out infinite; margin-top: -.15rem; }
+  @keyframes slideNudge { 50% { translate: 0 4px; } }
+  .slide.is-gone { opacity: 0; }
+  .dock { transition: opacity .35s, translate .35s; }
+  .dock.is-gone { opacity: 0; translate: 0 1rem; pointer-events: none; }
+
+  .toast { position: fixed; z-index: 80; left: 50%; bottom: 6.2rem; translate: -50% 12px; opacity: 0; transition: opacity .3s, translate .3s; pointer-events: none;
+    background: var(--sc-ink); color: #FFF7EC; padding: .75rem 1.2rem; border-radius: 999px; font: 500 var(--sc-t-sm)/1.2 var(--sc-font-text); white-space: nowrap; }
+  .toast.is-on { opacity: 1; translate: -50% 0; }
+
+  .cart { position: fixed; inset: 0; z-index: 90; }
+  .cart[hidden] { display: none; }
+  .cart__veil { position: absolute; inset: 0; background: rgb(43 23 9 / .42); }
+  .cart__panel { position: absolute; right: 0; top: 0; bottom: 0; width: min(26rem, 100vw); background: #FBF4EA; display: flex; flex-direction: column; box-shadow: -20px 0 50px -20px rgb(40 20 5 / .5); }
+  .cart__head { display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 1.4rem; border-bottom: 1px solid var(--sc-hairline-strong); }
+  .cart__head h2 { margin: 0; font: 400 var(--sc-t-xl)/1 var(--sc-font-display); }
+  .cart__x { border: 0; background: none; font-size: 2rem; line-height: 1; color: var(--sc-ink-soft); cursor: pointer; padding: 0 .2rem; }
+  .cart__body { flex: 1; overflow: auto; padding: 1.2rem 1.4rem; }
+  .cart__item { display: grid; grid-template-columns: 3.4rem 1fr auto; gap: 1rem; align-items: center; }
+  .cart__item img { height: 6.6rem; width: auto; justify-self: center; }
+  .cart__info b { display: block; font: 400 var(--sc-t-lg)/1.1 var(--sc-font-display); font-weight: 400; }
+  .cart__info span { display: block; margin: .25rem 0 .7rem; font-size: var(--sc-t-sm); color: var(--sc-ink-soft); }
+  .cart__rm { border: 0; background: none; color: var(--sc-ink-soft); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; font: 500 var(--sc-t-sm)/1 var(--sc-font-text); }
+  .cart__empty { display: none; color: var(--sc-ink-soft); }
+  .cart.is-empty .cart__item { display: none; }
+  .cart.is-empty .cart__empty { display: block; }
+  .cart.is-empty .cart__send { opacity: .45; pointer-events: none; }
+  .cart__foot { padding: 1.1rem 1.4rem 1.4rem; border-top: 1px solid var(--sc-hairline-strong); }
+  .cart__foot .btn { width: 100%; }
+  .cart__foot p { margin: .7rem 0 0; font-size: var(--sc-t-sm); color: var(--sc-ink-soft); text-align: center; }
+
+  .qty { display: inline-flex; align-items: center; height: 3.1rem; border: 1.5px solid var(--sc-hairline-strong); border-radius: 999px; background: #FFFaf3; }
+  .qty button { width: 2.8rem; height: 100%; border: 0; background: none; font-size: 1.35rem; color: var(--sc-ink); cursor: pointer; border-radius: 999px; }
+  .qty output { min-width: 1.8rem; text-align: center; font: 600 var(--sc-t-lg)/1 var(--sc-font-text); }
+  .qty--sm { height: 2.4rem; } .qty--sm button { width: 2.3rem; font-size: 1.1rem; }
+
+  /* ---------- 4 · pour, rebuilt: real bottle on a clean plate ---------- */
+  .pour { background: #EADCC9; --pp: var(--sc-p, 0);
+    --a1: clamp(0, calc((var(--pp) - .02) / .24), 1);
+    --e1: calc(var(--a1) * var(--a1) * (3 - 2 * var(--a1)));
+    --a2: clamp(0, calc((var(--pp) - .84) / .12), 1);
+    --e2: calc(var(--a2) * var(--a2) * (3 - 2 * var(--a2)));
+    --s1: clamp(0, calc((var(--pp) - .25) / .08), 1);
+    --s2: clamp(0, calc((var(--pp) - .8) / .06), 1);
+    --flow: calc(var(--s1) * (1 - var(--s2)));
+    --fill: clamp(0, calc((var(--pp) - .3) / .5), 1); }
+  .pour__haze { position: absolute; inset: 0; background: url(assets/pour-plate.webp) center / cover; filter: blur(26px) saturate(.9); scale: 1.1; opacity: 0; }
+  .scene { position: absolute; --W: max(100vw, 177.78vh); width: var(--W); aspect-ratio: 16 / 9; left: calc((100vw - var(--W)) * .42); top: 50%; translate: 0 -50%; }
+  .scene__plate { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+  .scene__fx { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .scene__bottle { position: absolute; max-width: none; width: auto; height: 47.95%;
+    left: calc(46% - 7.82% * var(--e1) + 2.2% * var(--e2)); top: calc(2% + 15.6% * var(--e1) - 3% * var(--e2));
+    translate: -50% -50%; rotate: calc(-40deg - 70deg * var(--e1) + 52deg * var(--e2));
+    opacity: clamp(0, calc(var(--a1) * 4), 1);
+    filter: drop-shadow(0 22px 22px rgb(70 35 10 / .22)) saturate(1.04); }
+  .st { fill: none; stroke-linecap: round; stroke-dasharray: 1 1; stroke-dashoffset: calc(1 - var(--s1) - var(--s2)); }
+  .st--o { stroke: #F0A27F; stroke-width: 13; opacity: .9; }
+  .st--m { stroke: #FFF; stroke-width: 15; }
+  .st--h { stroke: #FFE6D8; stroke-width: 4; stroke-dasharray: .05 .07; stroke-dashoffset: 0; opacity: .75; animation: pourFlow .5s linear infinite; }
+  @keyframes pourFlow { to { stroke-dashoffset: -.24; } }
+  .fx-tint { opacity: calc(var(--fill) * .62); mix-blend-mode: multiply; }
+  .fx-foam { fill: #FFF4EC; opacity: calc(var(--flow) * .7); }
+  .fx-rip { fill: none; stroke: #FFF3EA; stroke-width: 2.4; transform-box: fill-box; transform-origin: center; opacity: 0; animation: ripple 1.3s ease-out infinite; }
+  .fx-rip--b { animation-delay: -.65s; }
+  @keyframes ripple { from { scale: .6; opacity: calc(var(--flow) * .8); } to { scale: 3.4; opacity: 0; } }
+  .pour .sc-copy--trail { max-width: min(30rem, 36vw); bottom: auto; top: 50%; translate: 0 -50%; }
+  .pour h2 { font-size: var(--sc-t-3xl); }
+  .pour .sc-copy p { margin: 1.2rem 0 0 auto; font-size: var(--sc-t-lg); line-height: 1.45; color: var(--sc-ink-soft); max-width: 26ch; }
+  .pour .sc-scrim--trail { --sc-scrim-a: 80%; }
+
+  /* ---------- 5 · Brahmasthan buy target ---------- */
+  .brahm { --s: min(78vh, 46vw); position: absolute; z-index: 5; left: 64%; top: 52%; width: calc(var(--s) / 3); height: calc(var(--s) / 3); translate: -50% -50%;
+    --land: clamp(0, calc((var(--m) - .7) / .13), 1); opacity: var(--land); border: 0; padding: 0; background: transparent; border-radius: 14px; cursor: pointer; }
+  .brahm:focus-visible { outline: 3px solid #127A3A; outline-offset: 4px; }
+  .brahm__pill { position: absolute; left: 50%; bottom: calc(var(--s) * -.035); translate: -50% 50%; display: inline-flex; align-items: center; gap: .4rem; white-space: nowrap;
+    padding: .55rem 1rem .5rem .8rem; border-radius: 999px; background: #127A3A; color: #FFF; font: 600 var(--sc-t-sm)/1 var(--sc-font-text);
+    box-shadow: 0 10px 22px -10px rgb(8 80 35 / .8), 0 0 0 4px rgb(255 255 255 / .55); animation: pillPulse 1.8s ease-in-out infinite; }
+  .brahm:hover .brahm__pill { background: #0D5F2E; }
+  @keyframes pillPulse { 50% { scale: 1.06; } }
+  .brahm__hint { display: block; margin-top: .7rem; font-weight: 600; color: #127A3A; }
+
+  /* ---------- 6 · buy ---------- */
+  .buy { padding-block: clamp(3rem, 7vw, 7rem); }
+  .buy__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(2rem, 5vw, 6rem); align-items: center; }
+  .buy__visual { position: relative; aspect-ratio: 4 / 5; border-radius: var(--sc-r-lg); overflow: hidden;
+    background: radial-gradient(110% 80% at 50% 25%, #FBE3CC, #F2C6A2 55%, #E2A47A); box-shadow: var(--sc-e2, 0 30px 60px -30px rgb(60 30 10 / .45)); }
+  .buy__sprig { position: absolute; width: 86%; left: 50%; bottom: 6%; translate: -50% 0; max-width: none; filter: drop-shadow(0 16px 18px rgb(40 20 5 / .25)); }
+  .buy__pack { position: absolute; height: 80%; width: auto; max-width: none; left: 50%; top: 7%; translate: -50% 0; filter: drop-shadow(0 26px 26px rgb(60 25 5 / .3)); }
+  .buy h2 { font-size: var(--sc-t-3xl); margin: 0; }
+  .buy__sub { margin: .6rem 0 0; font-size: var(--sc-t-lg); color: var(--sc-ink-soft); }
+  .buy__points { margin: 1.5rem 0 0; padding: 0; list-style: none; display: grid; gap: .55rem; font-size: var(--sc-t-base); }
+  .buy__points li { padding-left: 1.5rem; position: relative; }
+  .buy__points li::before { content: ""; position: absolute; left: .2rem; top: .55em; width: .5rem; height: .5rem; border-radius: 50%; background: var(--sc-accent); }
+  .buy__row { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
+  .buy__note { margin: 1rem 0 0; font-size: var(--sc-t-sm); color: var(--sc-ink-soft); }
+
+  .close__mark { display: inline-flex; align-items: flex-start; margin: 0 auto 1rem; }
+  .close__mark .close__logo { margin: 0; }
+  .foot__mark { display: inline-flex; align-items: flex-start; }
 
   /* ---------- short laptops: keep the close and footer on one screen ---------- */
   @media (min-width: 861px) and (max-height: 820px) {
@@ -273,39 +369,49 @@
 
   /* ---------- phones: their own composition ---------- */
   @media (max-width: 860px) {
-    .hero [data-sc-stage]::after { content: ""; position: absolute; inset: 0 0 50% 0; z-index: 4; pointer-events: none;
-      background: linear-gradient(180deg, rgb(244 235 221 / .92) 0%, rgb(244 235 221 / .78) 60%, rgb(244 235 221 / 0) 100%); }
+    .hero [data-sc-stage]::after { content: ""; position: absolute; inset: 0 0 40% 0; z-index: 4; pointer-events: none;
+      background: linear-gradient(180deg, rgb(244 235 221 / .94) 0%, rgb(244 235 221 / .86) 68%, rgb(244 235 221 / 0) 100%); }
     .mark .mark__vastura { height: 28px; }
-    .snd { width: 38px; height: 38px; }
+    .snd { height: 38px; padding: 0 .8rem 0 .7rem; font-size: .82rem; gap: .45rem; }
+    .claim { font-size: .95rem; margin-bottom: .8rem; }
+    .dock { right: 1rem; bottom: max(1rem, env(safe-area-inset-bottom)); }
+    .dock__order { height: 3.1rem; padding: 0 1.2rem 0 1rem; }
+    .dock__cart { width: 3.1rem; height: 3.1rem; }
+    .slide { left: 1rem; translate: none; bottom: calc(max(1rem, env(safe-area-inset-bottom)) + .35rem); flex-direction: row; gap: .45rem; padding: .7rem .9rem; }
+    .slide i { margin-top: -.3rem; }
+    .toast { bottom: 8.6rem; }
+    .pour__haze { opacity: 1; }
+    .scene { --W: 260vw; left: -36.4vw; top: auto; bottom: 0; translate: none; }
+    .scene__plate { -webkit-mask-image: linear-gradient(180deg, transparent, #000 14%); mask-image: linear-gradient(180deg, transparent, #000 14%); }
+    .pour .sc-scrim--trail { display: none; }
+    .pour .sc-copy--trail { top: 5.6rem; bottom: auto; translate: none; max-width: none; left: var(--sc-gutter); right: var(--sc-gutter); text-align: left; }
+    .pour h2 { font-size: clamp(2.1rem, 9.5vw, 2.8rem); }
+    .pour .sc-copy p { margin-left: 0; font-size: 1.05rem; margin-top: .7rem; }
+    .brahm { --s: min(86vw, 52vh); left: 50%; top: 63%; }
+    .buy__grid { grid-template-columns: 1fr; }
+    .buy__visual { aspect-ratio: 1 / 1; }
+    .buy__row .qty { order: 0; }
+    .buy__row .btn { flex: 1 1 9rem; }
+
     .bar__end { gap: .45rem; }
     .mark i { height: 26px; }
     .mark img { width: 38px; height: 38px; }
-    .bar__cta { padding: .7rem .95rem .62rem; }
     .hero__bg { object-position: 64% 60%; }
     .hero__ghost { left: 50%; top: 40%; translate: -50% 0; font-size: 44vw; }
-    .hero__product { left: 50%; bottom: 9vh; height: 44vh; translate: -50% 0; }
+    .hero__product { left: 50%; bottom: 8vh; height: 36vh; translate: -50% 0; }
     .hero__fg { height: 24vh; left: -10vw; bottom: -6vh; }
     .hero__copy { top: 6.4rem; max-width: none; right: var(--sc-gutter); }
-    .hero__copy h1 { font-size: clamp(2.9rem, 13vw, 4.2rem); }
+    .hero__copy h1 { font-size: clamp(2.6rem, 12vw, 3.8rem); }
     .hero__copy .lede { font-size: 1.05rem; margin-top: .9rem; }
     .hero__note { display: none; }
-    .hook__a, .hook__b { max-width: none; right: var(--sc-gutter); left: var(--sc-gutter); }
-    .hook__a .sc-display { font-size: clamp(2.4rem, 10.5vw, 3.6rem); }
-    .hook__sprig { width: 40vw; right: 4vw; bottom: 4vh; opacity: .95; }
-    .hook__q { font-size: clamp(2.6rem, 12vw, 4rem); }
     .inside__grid { grid-template-columns: 1fr; }
     .duo figcaption, .duo figcaption .dev { font-size: 1.05rem; white-space: nowrap; }
-    .pour .sc-stage__poster, .pour video { object-position: 34% 50%; }
-    .pour .sc-copy--trail { top: auto; bottom: 7vh; translate: none; max-width: none; left: var(--sc-gutter); text-align: left; }
-    .pour p { margin-left: 0; }
-    .pour .sc-scrim--trail { --sc-scrim-angle: 0deg; }
     .board { --s: min(86vw, 52vh); left: 50%; top: 63%; }
     .mandala__copy { left: var(--sc-gutter); right: var(--sc-gutter); width: auto; top: 6rem; translate: none; height: 14rem; }
     .mandala__copy > div { top: 0; translate: none; }
     .mandala__copy h2 { font-size: clamp(1.9rem, 8vw, 2.5rem); }
     .mandala__copy p { font-size: 1rem; margin-top: .6rem; }
     .mandala__wash { background: linear-gradient(180deg, rgb(239 235 229 / .92) 0 34%, transparent 50%); }
-    .sku { width: 76vw; height: min(66vh, 34rem); }
     .close__toran { width: 190vw; translate: -50% -40%; }
     .close__inner { padding-top: 56vw; padding-bottom: 2vh; }
     .close h2 { font-size: clamp(2.2rem, 9.5vw, 3rem); }
@@ -317,11 +423,13 @@
   /* ---------- motion off: every bespoke state lands at its end ---------- */
   @media (prefers-reduced-motion: reduce) {
     .hero, .mandala { --q: 0; --m: 1; }
+    .pour { --pp: .56; }
+    .st--h, .fx-rip, .dock__order, .slide i, .brahm__pill { animation: none; }
+
     .board { --d1: 1; --d2: 1; --land: 1; rotate: none; }
     .cell { --on: 1; }
     .ring { display: none; }
     .lander { transform: none; }
-    .hook__sprig { transform: none; }
   }
 </style>
 </head>
@@ -334,13 +442,41 @@
   <a class="mark" href="#top" aria-label="EHN Vastura, top of page">
     <img src="assets/ehn-logo.webp" width="44" height="44" alt="EHN, Everyday Hygienic Need">
     <i aria-hidden="true"></i>
-    <img class="mark__vastura" src="assets/vastura-logo.webp" width="871" height="299" alt="Vastura">
+    <img class="mark__vastura" src="assets/vastura-logo.webp" width="871" height="299" alt="Vastura"><sup class="tm">TM</sup>
   </a>
   <div class="bar__end">
-    <button class="snd" type="button" aria-pressed="false" aria-label="Music" title="Music"><span></span><span></span><span></span><span></span></button>
-    <a class="bar__cta" href="https://wa.me/917089031212?text=Namaste%2C%20mujhe%20EHN%20Vastura%20order%20karna%20hai." target="_blank" rel="noopener" aria-label="WhatsApp par order karein"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Order karein</a>
+    <button class="snd" type="button" aria-pressed="false"><span class="snd__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="snd__txt">Sound off</span></button>
   </div>
 </header>
+
+<!-- always-on order dock, bottom right: cart + green WhatsApp order -->
+<div class="dock">
+  <button class="dock__cart" type="button" hidden aria-label="Cart dekhein"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2.2l2.1 10.3a1.6 1.6 0 0 0 1.6 1.3h8.4a1.6 1.6 0 0 0 1.6-1.2L20.6 8H6.1M9.5 20.2a.9.9 0 1 0 0-.1M17 20.2a.9.9 0 1 0 0-.1"/></svg><span class="dock__n">0</span></button>
+  <a class="dock__order" href="https://wa.me/917089031212?text=Namaste%2C%20mujhe%20EHN%20Vastura%20order%20karna%20hai." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Order karein</a>
+</div>
+<div class="slide" aria-hidden="true"><span>Slide down</span><i></i></div>
+<div class="toast" role="status" aria-live="polite"></div>
+
+<div class="cart" hidden>
+  <div class="cart__veil" data-close></div>
+  <aside class="cart__panel" role="dialog" aria-modal="true" aria-labelledby="cart-h">
+    <header class="cart__head"><h2 id="cart-h">Aapka cart</h2><button type="button" class="cart__x" data-close aria-label="Band karein">&times;</button></header>
+    <div class="cart__body">
+      <div class="cart__item">
+        <img src="assets/sandal-1l.webp" width="488" height="1500" alt="">
+        <div class="cart__info"><b>Vastura Sandal Fresh</b><span>Vastu Phenyl · 1 litre</span>
+          <div class="qty qty--sm"><button type="button" data-cq="-1" aria-label="Ek kam karein">&minus;</button><output class="cart__q">1</output><button type="button" data-cq="1" aria-label="Ek badhaiye">+</button></div>
+        </div>
+        <button type="button" class="cart__rm" aria-label="Cart se hatayein">Hatayein</button>
+      </div>
+      <p class="cart__empty">Cart khaali hai.</p>
+    </div>
+    <footer class="cart__foot">
+      <a class="btn btn--wa cart__send" href="https://wa.me/917089031212?text=Namaste%2C%20mujhe%20EHN%20Vastura%20order%20karna%20hai." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp par order bhejein</a>
+      <p>Daam aur delivery WhatsApp par confirm hogi.</p>
+    </footer>
+  </aside>
+</div>
 
 <main id="top">
 
@@ -357,6 +493,7 @@
 
       <div class="sc-copy hero__copy" data-sc-cue="0 0.62 0">
         <div class="lockup"><img src="assets/vastura-logo.webp" width="871" height="299" alt="Vastura"><sup>TM</sup></div>
+        <p class="claim"><span class="claim__star" aria-hidden="true">✦</span><span>Central India ka <b>pehla Vastu Phenyl</b></span></p>
         <p class="kicker">Vastu Dosh Nashak Cleaner · by EHN</p>
         <h1 class="sc-display" data-sc-kinetic="lines">Saaf bhi. <em>Shuddh</em> bhi.</h1>
         <p class="lede">Kala namak aur fitkari wala floor cleaner. <span class="dev">साफ़ भी, शुद्ध भी।</span></p>
@@ -364,29 +501,13 @@
     </div>
   </section>
 
-  <!-- 2 · TENSION / WIT: the question, then the neighbour's line -->
-  <section class="hook" data-sc-act="pin" data-sc-span="2.6" data-sc-drift="#E9D4BA">
-    <div data-sc-stage>
-      <img class="hook__sprig" src="assets/sandal.webp" width="1000" height="558" alt="" aria-hidden="true">
-      <div class="hook__a" data-sc-cue="0 0.46 0 0.12">
-        <small>Kabhi socha tha,</small>
-        <p class="sc-display sc-display--lg" data-sc-kinetic="lines">vastu ka itna bada upay ek bottle mein mil jaayega?</p>
-      </div>
-      <div class="hook__b" data-sc-cue="0.48 1 0.14 0.1">
-        <small>Isse pochha lagaiye, phir padosi poochne aa jaate hain:</small>
-        <span class="hook__q" lang="hi">पूजा करवाई है क्या?</span>
-        <span class="hook__qlat">“Pooja karwayi hai kya?”</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3 · SUBSTANCE: what's inside. A reading section with two wipes. -->
+   <!-- 3 · SUBSTANCE: what's inside. A reading section with two wipes. -->
   <section class="sc-section inside" data-sc-act="flow" data-sc-drift="#F5ECDF">
     <div class="sc-wrap inside__grid">
       <div class="sc-stack" data-sc-in data-sc-stagger="70">
         <p class="sc-label">Andar kya hai</p>
         <h2 class="sc-display">Kala namak. Fitkari. Ek mishran.</h2>
-        <p>Vastura mein kala namak aur fitkari ka mishran hai. Do cheezein jo har Indian ghar pehchaanta hai, ab ek floor cleaner mein. Chandan ya kapur ki khushbu ke saath.</p>
+        <p>Vastura mein kala namak aur fitkari ka mishran hai. Do cheezein jo har Indian ghar pehchaanta hai, ab ek floor cleaner mein. Chandan ki khushbu ke saath.</p>
         <blockquote>“Central India ka pehla Vastu Phenyl.”<cite>EHN</cite></blockquote>
       </div>
       <div class="duo">
@@ -406,13 +527,28 @@
     </div>
   </section>
 
-  <!-- 4 · THE RITUAL: the pour plays under your hand. The only clip on the page. -->
-  <section class="pour" data-sc-act="scrub" data-sc-span="2.6" data-sc-dwell="0.32" data-sc-drift="#EADCC9">
+  <!-- 4 · THE RITUAL: the real bottle tips over the bucket as you scroll; the stream is drawn, not filmed -->
+  <section class="pour" data-sc-act="pin" data-sc-span="2.6" data-sc-drift="#EADCC9">
     <div data-sc-stage>
-      <img class="sc-stage__poster" src="assets/pour-poster.webp" width="1920" height="1080" alt="Steel ki balti mein Vastura daalte hue haath">
-      <video data-sc-scrub data-sc-src="assets/pour.mp4" data-sc-src-mobile="assets/pour-m.mp4" muted playsinline></video>
+      <div class="pour__haze" aria-hidden="true"></div>
+      <div class="scene">
+        <img class="scene__plate" src="assets/pour-plate.webp" width="1920" height="1080" alt="Dhoop wale kamre mein steel ki balti, paani se bhari" loading="lazy">
+        <svg class="scene__fx" viewBox="0 0 1920 1080" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <radialGradient id="tint" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#F2A07C"/><stop offset="1" stop-color="#E9906E" stop-opacity=".55"/></radialGradient>
+            <mask id="streamMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1920" height="1080"><path class="st st--m" d="M490 279 C488 340 474 430 470 560" pathLength="1"/></mask>
+          </defs>
+          <ellipse class="fx-tint" cx="493" cy="566" rx="214" ry="29" fill="url(#tint)"/>
+          <ellipse class="fx-rip fx-rip--a" cx="470" cy="561" rx="30" ry="6"/>
+          <ellipse class="fx-rip fx-rip--b" cx="470" cy="561" rx="30" ry="6"/>
+          <ellipse class="fx-foam" cx="470" cy="560" rx="22" ry="5"/>
+          <path class="st st--o" d="M490 279 C488 340 474 430 470 560" pathLength="1"/>
+          <path class="st st--h" d="M490 279 C488 340 474 430 470 560" pathLength="1" mask="url(#streamMask)"/>
+        </svg>
+        <img class="scene__bottle" src="assets/sandal-open.webp" width="488" height="1445" alt="Vastura Sandal Fresh ki bottle se balti mein daalte hue" loading="lazy">
+      </div>
       <div class="sc-scrim sc-scrim--trail" aria-hidden="true"></div>
-      <div class="sc-copy sc-copy--trail" data-sc-cue="0.1 0.88">
+      <div class="sc-copy sc-copy--trail" data-sc-cue="0.06 0.94">
         <h2 class="sc-display" data-sc-kinetic="lines">Bas pochhe ke paani mein milaiye.</h2>
         <p>Aur poore ghar mein pochha laga dijiye. Bas itna hi.</p>
       </div>
@@ -448,6 +584,7 @@
         <span class="ring"></span>
         <img class="lander" src="assets/sandal-1l.webp" width="488" height="1500" alt="">
       </div>
+      <button class="brahm" type="button" data-buy="1" aria-label="Brahmasthan: Vastura Sandal Fresh abhi kharidein"><span class="brahm__pill"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Buy now</span></button>
 
       <div class="mandala__copy">
         <div data-sc-cue="0 0.32 0 0.1">
@@ -460,44 +597,34 @@
         </div>
         <div data-sc-cue="0.68 1 0.12 0.08">
           <h2 class="sc-display">Aur beech mein, Brahmasthan.</h2>
-          <p>Ghar ka dil. Wahin se shuruaat.</p>
+          <p>Ghar ka dil. Wahin se shuruaat. <b class="brahm__hint">Beech mein tap karein, seedha Buy now.</b></p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 6 · RANGE: two fragrances, two sizes, travelling sideways -->
-  <section class="range" data-sc-act="pan" data-sc-span="5.4" data-sc-drift="#F4EBDD" aria-label="Vastura range">
-    <div data-sc-stage>
-      <div class="rail" data-sc-pan="0.04">
-        <div class="rail__lead sc-stack">
-          <h2 class="sc-display">Do khushbu. Do size.</h2>
-          <p>Sandal Fresh mein chandan, Camphor Fresh mein kapur. 1 litre bottle, aur bade ghar ke liye 5 litre can.</p>
+  <!-- 6 · BUY: one product, add to cart or buy now (both land on WhatsApp) -->
+  <section id="buy" class="sc-section buy" data-sc-act="flow" data-sc-drift="#F4EBDD" aria-labelledby="buy-h">
+    <div class="sc-wrap buy__grid">
+      <div class="buy__visual" data-sc-reveal="up" data-sc-reveal-at="0.04 0.42">
+        <img class="buy__sprig" src="assets/sandal.webp" width="1000" height="558" alt="" aria-hidden="true" loading="lazy">
+        <img class="buy__pack" src="assets/sandal-1l.webp" width="488" height="1500" alt="Vastura Sandal Fresh 1 litre bottle" loading="lazy">
+      </div>
+      <div class="buy__info" data-sc-in data-sc-stagger="60">
+        <p class="claim claim--sm"><span class="claim__star" aria-hidden="true">✦</span><span>Central India ka <b>pehla Vastu Phenyl</b></span></p>
+        <h2 id="buy-h" class="sc-display">Vastura Sandal Fresh</h2>
+        <p class="buy__sub">Vastu Dosh Nashak Cleaner · 1 litre</p>
+        <ul class="buy__points">
+          <li>Kala namak aur fitkari ka mishran</li>
+          <li>Chandan ki khushbu</li>
+          <li>Pochhe ke paani mein milaiye, poora ghar</li>
+        </ul>
+        <div class="buy__row">
+          <div class="qty" aria-label="Kitni bottle"><button type="button" data-q="-1" aria-label="Ek kam karein">&minus;</button><output class="buy__q">1</output><button type="button" data-q="1" aria-label="Ek badhaiye">+</button></div>
+          <button type="button" class="btn btn--cart" data-add>Add to cart</button>
+          <button type="button" class="btn btn--wa" data-buy><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Buy now</button>
         </div>
-        <article class="sku sku--chandan">
-          <img class="sku__ing" src="assets/sandal.webp" width="1000" height="558" alt="" loading="lazy">
-          <img class="sku__pack" src="assets/sandal-1l.webp" width="488" height="1500" alt="Vastura Sandal Fresh 1 litre" loading="lazy">
-          <div class="sku__meta"><div><h3>Sandal Fresh</h3><span>Chandan</span></div><span class="size">1 L</span></div>
-        </article>
-        <article class="sku sku--kapur">
-          <img class="sku__ing" src="assets/camphor.webp" width="1000" height="688" alt="" loading="lazy">
-          <img class="sku__pack" src="assets/camphor-1l.webp" width="488" height="1500" alt="Vastura Camphor Fresh 1 litre" loading="lazy">
-          <div class="sku__meta"><div><h3>Camphor Fresh</h3><span>Kapur</span></div><span class="size">1 L</span></div>
-        </article>
-        <article class="sku sku--chandan sku--can">
-          <img class="sku__ing" src="assets/sandal.webp" width="1000" height="558" alt="" loading="lazy">
-          <img class="sku__pack" src="assets/sandal-5l.webp" width="605" height="1400" alt="Vastura Sandal Fresh 5 litre can" loading="lazy">
-          <div class="sku__meta"><div><h3>Sandal Fresh</h3><span>Chandan</span></div><span class="size">5 L</span></div>
-        </article>
-        <article class="sku sku--kapur sku--can">
-          <img class="sku__ing" src="assets/camphor.webp" width="1000" height="688" alt="" loading="lazy">
-          <img class="sku__pack" src="assets/camphor-5l.webp" width="605" height="1400" alt="Vastura Camphor Fresh 5 litre can" loading="lazy">
-          <div class="sku__meta"><div><h3>Camphor Fresh</h3><span>Kapur</span></div><span class="size">5 L</span></div>
-        </article>
-        <div class="rail__note">
-          <p>Dono mein kala namak aur fitkari. Khushbu aapki pasand.</p>
-          <a href="https://wa.me/917089031212?text=Namaste%2C%20mujhe%20EHN%20Vastura%20order%20karna%20hai." target="_blank" rel="noopener">WhatsApp par order karein</a>
-        </div>
+        <p class="buy__note">Order WhatsApp par jaata hai. Daam aur delivery wahin confirm hogi.</p>
       </div>
     </div>
   </section>
@@ -507,10 +634,10 @@
     <div data-sc-stage class="close__stage" data-sc-spotlight>
       <img class="close__toran" src="assets/toran.webp" width="2400" height="889" alt="" aria-hidden="true" loading="lazy">
       <div class="close__inner">
-        <img class="close__logo" src="assets/vastura-logo.webp" width="871" height="299" alt="Vastura" loading="lazy" data-sc-cue="0.02">
+        <div class="close__mark" data-sc-cue="0.02"><img class="close__logo" src="assets/vastura-logo.webp" width="871" height="299" alt="Vastura" loading="lazy"><sup class="tm">TM</sup></div>
         <h2 class="sc-display" data-sc-cue="0.04" data-sc-kinetic="lines">Ab ghar saaf bhi lagta hai. <em>Aur shuddh bhi.</em></h2>
-        <p class="quote" data-sc-cue="0.08">Vastura, Vastu Dosh Nashak Cleaner. Sandal Fresh aur Camphor Fresh.</p>
-        <a class="cta" href="https://wa.me/917089031212?text=Namaste%2C%20mujhe%20EHN%20Vastura%20order%20karna%20hai." target="_blank" rel="noopener" data-sc-magnet="0.26" data-sc-cue="0.06" data-sc-rise="0"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Order karein</a>
+        <p class="quote" data-sc-cue="0.08">Vastura, Central India ka pehla Vastu Phenyl. Sandal Fresh, chandan ki khushbu.</p>
+        <a class="cta cta--wa" data-order href="https://wa.me/917089031212?text=Namaste%2C%20mujhe%20EHN%20Vastura%20order%20karna%20hai." target="_blank" rel="noopener" data-sc-magnet="0.26" data-sc-cue="0.06" data-sc-rise="0"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Order karein</a>
         <p class="cta__note" data-sc-cue="0.08">WhatsApp par seedha order</p>
         <div class="close__contact" data-sc-cue="0.1">
           <a href="tel:+917089031212">+91 70890 31212</a>
@@ -520,7 +647,7 @@
       <footer class="foot">
         <div class="foot__brand">
           <img class="foot__ehn" src="assets/ehn-logo.webp" width="40" height="40" alt="EHN">
-          <img class="foot__vastura" src="assets/vastura-logo.webp" width="871" height="299" alt="Vastura" loading="lazy">
+          <span class="foot__mark"><img class="foot__vastura" src="assets/vastura-logo.webp" width="871" height="299" alt="Vastura" loading="lazy"><sup class="tm">TM</sup></span>
         </div>
         <p class="foot__tag">Bring EHN. Bring Hygiene.</p>
         <p class="foot__meta"><a href="https://www.kedvasshygieneproducts.com/">kedvasshygieneproducts.com</a><span>© 2026 EHN</span></p>
@@ -540,7 +667,8 @@
   const KEY = 'vastura-music', LEVEL = 0.2, AC = window.AudioContext || window.webkitAudioContext;
   if (!AC) { btn.hidden = true; return; }
   let ctx, gain, src, buf, loading, on = false, started = false;
-  const ui = () => { btn.classList.toggle('is-on', on); btn.setAttribute('aria-pressed', String(on)); };
+  const txt = btn.querySelector('.snd__txt');
+  const ui = () => { btn.classList.toggle('is-on', on); btn.setAttribute('aria-pressed', String(on)); if (txt) txt.textContent = on ? 'Sound on' : 'Sound off'; };
   const unlock = () => {
     if (!ctx) { ctx = new AC(); gain = ctx.createGain(); gain.gain.value = 0; gain.connect(ctx.destination); }
     if (ctx.state !== 'running') { const b = ctx.createBuffer(1, 1, 22050), s = ctx.createBufferSource(); s.buffer = b; s.connect(ctx.destination); s.start(0); }
@@ -568,6 +696,60 @@
   }
   evs.forEach(n => addEventListener(n, first, true));
   document.addEventListener('visibilitychange', () => { if (!ctx) return; if (document.hidden) ctx.suspend(); else if (on) ctx.resume(); });
+})();
+</script>
+<script>
+/* Cart, Buy now, Brahmasthan tap and the Slide down cue. One product; every order lands on WhatsApp. */
+(() => {
+  const PHONE = '917089031212', ITEM = 'Vastura Sandal Fresh 1 L', KEY = 'vastura-cart';
+  const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
+  const wa = n => 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(
+    n > 0 ? 'Namaste, mujhe EHN Vastura order karna hai:\n' + ITEM + ' x ' + n : 'Namaste, mujhe EHN Vastura order karna hai.');
+  const go = url => window.open(url, '_blank', 'noopener');
+  let cart = Math.max(0, parseInt(localStorage.getItem(KEY) || '0', 10) || 0);
+  let pick = 1;
+
+  const cartEl = $('.cart'), dockCart = $('.dock__cart'), toastEl = $('.toast');
+  function render() {
+    localStorage.setItem(KEY, String(cart));
+    dockCart.hidden = cart === 0; $('.dock__n').textContent = cart;
+    $('.cart__q').textContent = cart; cartEl.classList.toggle('is-empty', cart === 0);
+    const url = wa(cart);
+    $('.cart__send').href = url; $('.dock__order').href = url; $$('[data-order]').forEach(a => a.href = url);
+  }
+  let tId;
+  function toast(t) { toastEl.textContent = t; toastEl.classList.add('is-on'); clearTimeout(tId); tId = setTimeout(() => toastEl.classList.remove('is-on'), 2200); }
+
+  // quantity picker in the buy section
+  $$('[data-q]').forEach(b => b.addEventListener('click', () => { pick = Math.min(50, Math.max(1, pick + +b.dataset.q)); $('.buy__q').textContent = pick; }));
+  $('[data-add]').addEventListener('click', () => { cart = Math.min(99, cart + pick); render(); toast(pick + ' bottle cart mein add ho gayi'); });
+
+  // Buy now: straight to WhatsApp with this quantity; the Brahmasthan tap buys one
+  $$('[data-buy]').forEach(b => b.addEventListener('click', () => {
+    if (b.classList.contains('brahm')) {
+      const p = parseFloat(getComputedStyle(b.closest('.mandala')).getPropertyValue('--sc-p')) || 0;
+      if (p < .78 && !matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      go(wa(1)); return;
+    }
+    go(wa(pick));
+  }));
+
+  // cart drawer
+  let last;
+  function show() { last = document.activeElement; cartEl.hidden = false; document.documentElement.style.overflow = 'hidden'; $('.cart__x').focus(); }
+  function hide() { cartEl.hidden = true; document.documentElement.style.overflow = ''; if (last && last.focus) last.focus(); }
+  dockCart.addEventListener('click', show);
+  $$('[data-close]', cartEl).forEach(b => b.addEventListener('click', hide));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !cartEl.hidden) hide(); });
+  $$('[data-cq]').forEach(b => b.addEventListener('click', () => { cart = Math.min(99, Math.max(0, cart + +b.dataset.cq)); render(); }));
+  $('.cart__rm').addEventListener('click', () => { cart = 0; render(); });
+  render();
+
+  // Slide down: on every page until the last one
+  const slide = $('.slide'), closeSec = $('.close');
+  const dock = $('.dock');
+  const tick = () => { const r = closeSec.getBoundingClientRect(), end = r.top < innerHeight * .2; slide.classList.toggle('is-gone', end); dock.classList.toggle('is-gone', end); };
+  addEventListener('scroll', tick, { passive: true }); addEventListener('resize', tick); tick();
 })();
 </script>
 </body>
